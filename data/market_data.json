@@ -1,42 +1,42 @@
 {
-  "updatedAtWib": "2026-11-30 05:24:54 WIB",
-  "timestamp": 1795991094,
+  "updatedAtWib": "2026-11-30 09:42:30 WIB",
+  "timestamp": 1796006550,
   "spot": {
-    "price": 3668.5,
-    "changePct": -9.0,
-    "high": 3682.3,
+    "price": 3691.2,
+    "changePct": -8.44,
+    "high": 3731.3,
     "low": 3453.8,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
     "rate": 18375.0,
-    "changePct": 0.49,
+    "changePct": 1.06,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-11-30",
-    "sell": 2561000,
-    "buyback": 2404000,
+    "sell": 2577000,
+    "buyback": 2419000,
     "prevDaySell": 2550000,
-    "changeIdr": 11000,
-    "changePct": 0.43,
-    "spotIdrGram": 2167238.0,
+    "changeIdr": 27000,
+    "changePct": 1.06,
+    "spotIdrGram": 2180648.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.03,
-      "changePct": -0.27,
+      "price": 104.15,
+      "changePct": -0.17,
       "suffix": "pts"
     },
     "wti": {
-      "price": 83.08,
-      "changePct": 3.63,
+      "price": 83.34,
+      "changePct": 3.95,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 43.7,
-      "changePct": 1.29,
+      "price": 44.15,
+      "changePct": 2.32,
       "suffix": "$/oz"
     },
     "yield": {
@@ -46,46 +46,6 @@
     }
   },
   "candles1h": [
-    {
-      "time": 1794592800,
-      "open": 3888.8,
-      "high": 3891.5,
-      "low": 3881.6,
-      "close": 3884.3,
-      "volume": 6129.0
-    },
-    {
-      "time": 1794596400,
-      "open": 3883.8,
-      "high": 3884.8,
-      "low": 3876.5,
-      "close": 3878.5,
-      "volume": 3698.0
-    },
-    {
-      "time": 1794600000,
-      "open": 3878.3,
-      "high": 3883.0,
-      "low": 3874.6,
-      "close": 3881.8,
-      "volume": 5065.0
-    },
-    {
-      "time": 1794603600,
-      "open": 3881.8,
-      "high": 3888.9,
-      "low": 3872.9,
-      "close": 3886.3,
-      "volume": 3645.0
-    },
-    {
-      "time": 1794783600,
-      "open": 3889.2,
-      "high": 3904.3,
-      "low": 3880.5,
-      "close": 3903.4,
-      "volume": 3534.0
-    },
     {
       "time": 1794787200,
       "open": 3903.0,
@@ -1645,17 +1605,49 @@
       "low": 3666.2,
       "close": 3668.5,
       "volume": 0.0
+    },
+    {
+      "time": 1795993200,
+      "open": 3692.8,
+      "high": 3729.4,
+      "low": 3691.6,
+      "close": 3720.4,
+      "volume": 5841.0
+    },
+    {
+      "time": 1795996800,
+      "open": 3719.8,
+      "high": 3723.6,
+      "low": 3695.3,
+      "close": 3717.4,
+      "volume": 4675.0
+    },
+    {
+      "time": 1796000400,
+      "open": 3716.3,
+      "high": 3731.3,
+      "low": 3694.3,
+      "close": 3699.3,
+      "volume": 9351.0
+    },
+    {
+      "time": 1796004000,
+      "open": 3700.0,
+      "high": 3700.2,
+      "low": 3686.1,
+      "close": 3689.0,
+      "volume": 2896.0
+    },
+    {
+      "time": 1796005949,
+      "open": 3691.2,
+      "high": 3691.2,
+      "low": 3691.2,
+      "close": 3691.2,
+      "volume": 0.0
     }
   ],
   "candles1d": [
-    {
-      "time": 1770872400,
-      "open": 5107.3,
-      "high": 5122.8,
-      "low": 4900.0,
-      "close": 4948.4,
-      "volume": 161618.0
-    },
     {
       "time": 1770958800,
       "open": 4950.0,
@@ -3242,11 +3234,19 @@
     },
     {
       "time": 1795789800,
-      "open": 3619.8,
-      "high": 3712.8,
-      "low": 3578.8,
-      "close": 3668.5,
-      "volume": 228331.0
+      "open": 3590.3,
+      "high": 3683.5,
+      "low": 3549.9,
+      "close": 3639.6,
+      "volume": 124601.0
+    },
+    {
+      "time": 1796005949,
+      "open": 3684.1,
+      "high": 3731.3,
+      "low": 3675.7,
+      "close": 3691.2,
+      "volume": 24497.0
     }
   ],
   "antamHistory": [
@@ -3603,6 +3603,12 @@
       "sell": 2561000,
       "buyback": 2404000,
       "spotIdrGram": 2167238.0
+    },
+    {
+      "time": 1796006550,
+      "sell": 2577000,
+      "buyback": 2419000,
+      "spotIdrGram": 2180648.0
     }
   ],
   "events": [
