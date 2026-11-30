@@ -1,9 +1,9 @@
 {
-  "updatedAtWib": "2026-12-01 01:32:11 WIB",
-  "timestamp": 1796063531,
+  "updatedAtWib": "2026-12-01 05:43:06 WIB",
+  "timestamp": 1796078586,
   "spot": {
-    "price": 3667.6,
-    "changePct": -5.93,
+    "price": 3653.2,
+    "changePct": -6.3,
     "high": 3731.3,
     "low": 3634.6,
     "source": "GitHub Actions \u00b7 Live Market Feed"
@@ -15,61 +15,37 @@
   },
   "antam": {
     "date": "2026-12-01",
-    "sell": 2548000,
-    "buyback": 2392000,
+    "sell": 2538000,
+    "buyback": 2383000,
     "prevDaySell": 2545000,
-    "changeIdr": 3000,
-    "changePct": 0.12,
-    "spotIdrGram": 2155858.0,
+    "changeIdr": -7000,
+    "changePct": -0.28,
+    "spotIdrGram": 2147394.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.43,
-      "changePct": 0.6,
+      "price": 104.42,
+      "changePct": 0.59,
       "suffix": "pts"
     },
     "wti": {
-      "price": 83.28,
-      "changePct": 1.5,
+      "price": 82.51,
+      "changePct": 0.56,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 43.48,
-      "changePct": 6.69,
+      "price": 43.18,
+      "changePct": 5.94,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.95,
-      "changePct": 0.63,
+      "price": 4.92,
+      "changePct": 0.1,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1794844800,
-      "open": 3862.1,
-      "high": 3867.9,
-      "low": 3859.1,
-      "close": 3867.1,
-      "volume": 8685.0
-    },
-    {
-      "time": 1794848400,
-      "open": 3866.9,
-      "high": 3874.4,
-      "low": 3857.7,
-      "close": 3859.1,
-      "volume": 6796.0
-    },
-    {
-      "time": 1794852000,
-      "open": 3858.2,
-      "high": 3859.1,
-      "low": 3843.7,
-      "close": 3858.6,
-      "volume": 11144.0
-    },
     {
       "time": 1794855600,
       "open": 3858.4,
@@ -1634,16 +1610,40 @@
       "time": 1796061600,
       "open": 3669.1,
       "high": 3669.4,
-      "low": 3660.5,
-      "close": 3667.0,
-      "volume": 1712.0
+      "low": 3658.5,
+      "close": 3659.5,
+      "volume": 4621.0
     },
     {
-      "time": 1796062927,
-      "open": 3667.6,
-      "high": 3667.6,
-      "low": 3667.6,
-      "close": 3667.6,
+      "time": 1796065200,
+      "open": 3659.4,
+      "high": 3662.3,
+      "low": 3654.1,
+      "close": 3656.4,
+      "volume": 3504.0
+    },
+    {
+      "time": 1796068800,
+      "open": 3656.3,
+      "high": 3660.9,
+      "low": 3651.1,
+      "close": 3651.6,
+      "volume": 4328.0
+    },
+    {
+      "time": 1796072400,
+      "open": 3651.9,
+      "high": 3655.9,
+      "low": 3649.3,
+      "close": 3653.2,
+      "volume": 2238.0
+    },
+    {
+      "time": 1796075999,
+      "open": 3653.2,
+      "high": 3653.2,
+      "low": 3653.2,
+      "close": 3653.2,
       "volume": 0.0
     }
   ],
@@ -3245,8 +3245,8 @@
       "open": 3684.1,
       "high": 3731.3,
       "low": 3634.6,
-      "close": 3667.6,
-      "volume": 117049.0
+      "close": 3653.2,
+      "volume": 130017.0
     }
   ],
   "antamHistory": [
@@ -3633,6 +3633,12 @@
       "sell": 2548000,
       "buyback": 2392000,
       "spotIdrGram": 2155858.0
+    },
+    {
+      "time": 1796078586,
+      "sell": 2538000,
+      "buyback": 2383000,
+      "spotIdrGram": 2147394.0
     }
   ],
   "events": [
@@ -3650,8 +3656,8 @@
       "impact": "medium",
       "name": "[USD] ISM Manufacturing PMI",
       "icon": "\u25a4",
-      "move": "Fcst: 55.2 | Prev: 55.5",
-      "forecast": "55.2",
+      "move": "Fcst: 55.0 | Prev: 55.5",
+      "forecast": "55.0",
       "previous": "55.5"
     },
     {
@@ -3659,8 +3665,8 @@
       "impact": "medium",
       "name": "[USD] JOLTS Job Openings",
       "icon": "\u25a4",
-      "move": "Fcst: 7.49M | Prev: 7.52M",
-      "forecast": "7.49M",
+      "move": "Fcst: 7.44M | Prev: 7.52M",
+      "forecast": "7.44M",
       "previous": "7.52M"
     },
     {
@@ -3668,8 +3674,8 @@
       "impact": "low",
       "name": "[USD] Construction Spending m/m",
       "icon": "\u25c9",
-      "move": "Fcst: 0.8% | Prev: -1.9%",
-      "forecast": "0.8%",
+      "move": "Fcst: 0.7% | Prev: -1.9%",
+      "forecast": "0.7%",
       "previous": "-1.9%"
     },
     {
@@ -3686,8 +3692,8 @@
       "impact": "low",
       "name": "[USD] ISM Manufacturing Prices",
       "icon": "\u25c9",
-      "move": "Fcst: 71.1 | Prev: 75.2",
-      "forecast": "71.1",
+      "move": "Fcst: 71.4 | Prev: 75.2",
+      "forecast": "71.4",
       "previous": "75.2"
     },
     {
@@ -3704,8 +3710,8 @@
       "impact": "low",
       "name": "[USD] Omdia Total Vehicle Sales",
       "icon": "\u25c9",
-      "move": "Fcst: 15.7M | Prev: 15.5M",
-      "forecast": "15.7M",
+      "move": "Fcst: 15.8M | Prev: 15.5M",
+      "forecast": "15.8M",
       "previous": "15.5M"
     },
     {
