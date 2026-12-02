@@ -1,9 +1,9 @@
 {
-  "updatedAtWib": "2026-12-02 22:48:26 WIB",
-  "timestamp": 1796226506,
+  "updatedAtWib": "2026-12-03 02:28:23 WIB",
+  "timestamp": 1796239703,
   "spot": {
-    "price": 3668.5,
-    "changePct": -7.59,
+    "price": 3688.8,
+    "changePct": -7.07,
     "high": 3706.0,
     "low": 3594.8,
     "source": "GitHub Actions \u00b7 Live Market Feed"
@@ -14,70 +14,38 @@
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-02",
-    "sell": 2551000,
-    "buyback": 2394000,
-    "prevDaySell": 2531000,
-    "changeIdr": 20000,
-    "changePct": 0.79,
-    "spotIdrGram": 2158392.0,
+    "date": "2026-12-03",
+    "sell": 2565000,
+    "buyback": 2407000,
+    "prevDaySell": 2551000,
+    "changeIdr": 14000,
+    "changePct": 0.55,
+    "spotIdrGram": 2170336.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.76,
-      "changePct": 1.05,
+      "price": 104.83,
+      "changePct": 1.12,
       "suffix": "pts"
     },
     "wti": {
-      "price": 87.66,
-      "changePct": 4.76,
+      "price": 87.1,
+      "changePct": 4.09,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 44.4,
-      "changePct": 10.84,
+      "price": 44.83,
+      "changePct": 11.92,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 5.06,
-      "changePct": 4.46,
+      "price": 5.08,
+      "changePct": 4.7,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1795006800,
-      "open": 3745.6,
-      "high": 3792.9,
-      "low": 3745.3,
-      "close": 3784.5,
-      "volume": 20864.0
-    },
-    {
-      "time": 1795010400,
-      "open": 3784.5,
-      "high": 3789.9,
-      "low": 3766.2,
-      "close": 3769.6,
-      "volume": 18605.0
-    },
-    {
-      "time": 1795014000,
-      "open": 3769.9,
-      "high": 3772.8,
-      "low": 3752.8,
-      "close": 3756.5,
-      "volume": 17630.0
-    },
-    {
-      "time": 1795017600,
-      "open": 3756.7,
-      "high": 3758.2,
-      "low": 3737.6,
-      "close": 3748.6,
-      "volume": 17742.0
-    },
     {
       "time": 1795021200,
       "open": 3747.9,
@@ -1635,15 +1603,47 @@
       "open": 3684.2,
       "high": 3685.0,
       "low": 3661.9,
-      "close": 3669.7,
-      "volume": 7568.0
+      "close": 3675.5,
+      "volume": 9994.0
     },
     {
-      "time": 1796225904,
-      "open": 3668.5,
-      "high": 3668.5,
-      "low": 3668.5,
-      "close": 3668.5,
+      "time": 1796227200,
+      "open": 3675.7,
+      "high": 3678.8,
+      "low": 3665.8,
+      "close": 3672.4,
+      "volume": 7509.0
+    },
+    {
+      "time": 1796230800,
+      "open": 3672.7,
+      "high": 3683.0,
+      "low": 3664.8,
+      "close": 3681.1,
+      "volume": 5170.0
+    },
+    {
+      "time": 1796234400,
+      "open": 3680.9,
+      "high": 3683.0,
+      "low": 3676.8,
+      "close": 3680.6,
+      "volume": 3610.0
+    },
+    {
+      "time": 1796238000,
+      "open": 3679.8,
+      "high": 3690.5,
+      "low": 3679.4,
+      "close": 3689.0,
+      "volume": 902.0
+    },
+    {
+      "time": 1796239098,
+      "open": 3688.8,
+      "high": 3688.8,
+      "low": 3688.8,
+      "close": 3688.8,
       "volume": 0.0
     }
   ],
@@ -3245,8 +3245,8 @@
       "open": 3633.0,
       "high": 3705.9,
       "low": 3594.8,
-      "close": 3668.5,
-      "volume": 101635.0
+      "close": 3688.6,
+      "volume": 121112.0
     }
   ],
   "antamHistory": [
@@ -3699,6 +3699,12 @@
       "sell": 2551000,
       "buyback": 2394000,
       "spotIdrGram": 2158392.0
+    },
+    {
+      "time": 1796239703,
+      "sell": 2565000,
+      "buyback": 2407000,
+      "spotIdrGram": 2170336.0
     }
   ],
   "events": [
@@ -3752,8 +3758,8 @@
       "impact": "low",
       "name": "[USD] Natural Gas Storage",
       "icon": "\u25c9",
-      "move": "Fcst: -21B | Prev: -24B",
-      "forecast": "-21B",
+      "move": "Fcst: -22B | Prev: -24B",
+      "forecast": "-22B",
       "previous": "-24B"
     },
     {
