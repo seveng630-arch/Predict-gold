@@ -1,42 +1,42 @@
 {
-  "updatedAtWib": "2026-12-03 14:50:21 WIB",
-  "timestamp": 1796284221,
+  "updatedAtWib": "2026-12-03 18:56:55 WIB",
+  "timestamp": 1796299015,
   "spot": {
-    "price": 3687.5,
-    "changePct": -6.42,
-    "high": 3716.2,
-    "low": 3628.7,
+    "price": 3763.5,
+    "changePct": -4.49,
+    "high": 3774.0,
+    "low": 3655.8,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18427.0,
-    "changePct": 4.06,
+    "rate": 18410.0,
+    "changePct": 3.96,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-03",
-    "sell": 2582000,
-    "buyback": 2422000,
+    "sell": 2633000,
+    "buyback": 2470000,
     "prevDaySell": 2551000,
-    "changeIdr": 31000,
-    "changePct": 1.22,
-    "spotIdrGram": 2184628.0,
+    "changeIdr": 82000,
+    "changePct": 3.21,
+    "spotIdrGram": 2227596.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.98,
-      "changePct": 0.57,
+      "price": 104.89,
+      "changePct": 0.48,
       "suffix": "pts"
     },
     "wti": {
-      "price": 86.8,
-      "changePct": 5.34,
+      "price": 85.34,
+      "changePct": 3.57,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 45.82,
-      "changePct": 6.76,
+      "price": 46.48,
+      "changePct": 8.31,
       "suffix": "$/oz"
     },
     "yield": {
@@ -46,46 +46,6 @@
     }
   },
   "candles1h": [
-    {
-      "time": 1795060800,
-      "open": 3721.2,
-      "high": 3729.8,
-      "low": 3720.9,
-      "close": 3724.2,
-      "volume": 3623.0
-    },
-    {
-      "time": 1795064400,
-      "open": 3725.5,
-      "high": 3745.6,
-      "low": 3722.6,
-      "close": 3741.4,
-      "volume": 6824.0
-    },
-    {
-      "time": 1795068000,
-      "open": 3741.2,
-      "high": 3743.1,
-      "low": 3729.2,
-      "close": 3734.2,
-      "volume": 4205.0
-    },
-    {
-      "time": 1795071600,
-      "open": 3733.9,
-      "high": 3742.6,
-      "low": 3731.7,
-      "close": 3738.4,
-      "volume": 4645.0
-    },
-    {
-      "time": 1795075200,
-      "open": 3737.7,
-      "high": 3743.8,
-      "low": 3731.1,
-      "close": 3737.5,
-      "volume": 5067.0
-    },
     {
       "time": 1795078800,
       "open": 3737.5,
@@ -1610,9 +1570,17 @@
       "time": 1796266800,
       "open": 3698.5,
       "high": 3701.8,
-      "low": 3691.0,
-      "close": 3696.2,
-      "volume": 977.0
+      "low": 3681.3,
+      "close": 3693.8,
+      "volume": 4932.0
+    },
+    {
+      "time": 1796270400,
+      "open": 3693.8,
+      "high": 3694.3,
+      "low": 3677.5,
+      "close": 3678.0,
+      "volume": 1911.0
     },
     {
       "time": 1796274000,
@@ -1634,16 +1602,48 @@
       "time": 1796281200,
       "open": 3707.8,
       "high": 3715.4,
-      "low": 3687.3,
-      "close": 3688.7,
-      "volume": 3649.0
+      "low": 3683.8,
+      "close": 3689.1,
+      "volume": 4986.0
     },
     {
-      "time": 1796283616,
-      "open": 3687.5,
-      "high": 3687.5,
-      "low": 3687.5,
-      "close": 3687.5,
+      "time": 1796284800,
+      "open": 3689.0,
+      "high": 3691.0,
+      "low": 3672.3,
+      "close": 3677.1,
+      "volume": 6156.0
+    },
+    {
+      "time": 1796288400,
+      "open": 3677.3,
+      "high": 3726.8,
+      "low": 3676.8,
+      "close": 3724.3,
+      "volume": 9537.0
+    },
+    {
+      "time": 1796292000,
+      "open": 3724.8,
+      "high": 3766.4,
+      "low": 3723.3,
+      "close": 3761.8,
+      "volume": 23196.0
+    },
+    {
+      "time": 1796295600,
+      "open": 3761.2,
+      "high": 3774.0,
+      "low": 3746.4,
+      "close": 3762.8,
+      "volume": 12282.0
+    },
+    {
+      "time": 1796298411,
+      "open": 3763.5,
+      "high": 3763.5,
+      "low": 3763.5,
+      "close": 3763.5,
       "volume": 0.0
     }
   ],
@@ -3243,10 +3243,10 @@
     {
       "time": 1796274000,
       "open": 3687.1,
-      "high": 3716.2,
+      "high": 3774.0,
       "low": 3662.9,
-      "close": 3687.5,
-      "volume": 45143.0
+      "close": 3763.5,
+      "volume": 97822.0
     }
   ],
   "antamHistory": [
@@ -3723,18 +3723,15 @@
       "sell": 2582000,
       "buyback": 2422000,
       "spotIdrGram": 2184628.0
+    },
+    {
+      "time": 1796299015,
+      "sell": 2633000,
+      "buyback": 2470000,
+      "spotIdrGram": 2227596.0
     }
   ],
   "events": [
-    {
-      "time": 1796293800,
-      "impact": "low",
-      "name": "[USD] Challenger Job Cuts y/y",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": "-71.3%"
-    },
     {
       "time": 1796304600,
       "impact": "low",
@@ -3815,6 +3812,15 @@
       "move": "Fcst: 53.4 | Prev: 51.0",
       "forecast": "53.4",
       "previous": "51.0"
+    },
+    {
+      "time": 1796396400,
+      "impact": "medium",
+      "name": "[USD] Prelim UoM Inflation Expectations",
+      "icon": "\u25a4",
+      "move": "Gejolak Sedang (\u00b10,4\u20131,2%)",
+      "forecast": "",
+      "previous": "4.3%"
     }
   ]
 }
