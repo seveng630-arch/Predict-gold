@@ -1,83 +1,51 @@
 {
-  "updatedAtWib": "2026-12-03 18:56:55 WIB",
-  "timestamp": 1796299015,
+  "updatedAtWib": "2026-12-03 23:02:47 WIB",
+  "timestamp": 1796313767,
   "spot": {
-    "price": 3763.5,
-    "changePct": -4.49,
-    "high": 3774.0,
-    "low": 3655.8,
+    "price": 3783.6,
+    "changePct": -3.98,
+    "high": 3803.6,
+    "low": 3662.9,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18410.0,
-    "changePct": 3.96,
+    "rate": 18431.0,
+    "changePct": 4.08,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-03",
-    "sell": 2633000,
-    "buyback": 2470000,
+    "sell": 2650000,
+    "buyback": 2486000,
     "prevDaySell": 2551000,
-    "changeIdr": 82000,
-    "changePct": 3.21,
-    "spotIdrGram": 2227596.0,
+    "changeIdr": 99000,
+    "changePct": 3.88,
+    "spotIdrGram": 2242048.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.89,
-      "changePct": 0.48,
+      "price": 104.98,
+      "changePct": 0.57,
       "suffix": "pts"
     },
     "wti": {
-      "price": 85.34,
-      "changePct": 3.57,
+      "price": 84.87,
+      "changePct": 3.0,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 46.48,
-      "changePct": 8.31,
+      "price": 46.47,
+      "changePct": 8.28,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 5.08,
-      "changePct": 4.7,
+      "price": 5.07,
+      "changePct": 4.54,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1795078800,
-      "open": 3737.5,
-      "high": 3742.4,
-      "low": 3726.3,
-      "close": 3727.2,
-      "volume": 4815.0
-    },
-    {
-      "time": 1795082400,
-      "open": 3727.2,
-      "high": 3738.7,
-      "low": 3726.6,
-      "close": 3736.7,
-      "volume": 4471.0
-    },
-    {
-      "time": 1795086000,
-      "open": 3737.0,
-      "high": 3738.1,
-      "low": 3719.9,
-      "close": 3720.1,
-      "volume": 4816.0
-    },
-    {
-      "time": 1795089600,
-      "open": 3720.0,
-      "high": 3722.6,
-      "low": 3711.7,
-      "close": 3721.3,
-      "volume": 6223.0
-    },
     {
       "time": 1795093200,
       "open": 3721.4,
@@ -1635,15 +1603,47 @@
       "open": 3761.2,
       "high": 3774.0,
       "low": 3746.4,
-      "close": 3762.8,
-      "volume": 12282.0
+      "close": 3763.6,
+      "volume": 14535.0
     },
     {
-      "time": 1796298411,
-      "open": 3763.5,
-      "high": 3763.5,
-      "low": 3763.5,
-      "close": 3763.5,
+      "time": 1796299200,
+      "open": 3763.2,
+      "high": 3786.2,
+      "low": 3751.0,
+      "close": 3780.5,
+      "volume": 17730.0
+    },
+    {
+      "time": 1796302800,
+      "open": 3779.9,
+      "high": 3803.6,
+      "low": 3774.6,
+      "close": 3775.7,
+      "volume": 23114.0
+    },
+    {
+      "time": 1796306400,
+      "open": 3774.9,
+      "high": 3796.0,
+      "low": 3760.6,
+      "close": 3788.1,
+      "volume": 21031.0
+    },
+    {
+      "time": 1796310000,
+      "open": 3787.3,
+      "high": 3797.7,
+      "low": 3780.0,
+      "close": 3783.8,
+      "volume": 13297.0
+    },
+    {
+      "time": 1796313165,
+      "open": 3783.6,
+      "high": 3783.6,
+      "low": 3783.6,
+      "close": 3783.6,
       "volume": 0.0
     }
   ],
@@ -3243,10 +3243,10 @@
     {
       "time": 1796274000,
       "open": 3687.1,
-      "high": 3774.0,
+      "high": 3803.4,
       "low": 3662.9,
-      "close": 3763.5,
-      "volume": 97822.0
+      "close": 3783.0,
+      "volume": 175184.0
     }
   ],
   "antamHistory": [
@@ -3729,54 +3729,15 @@
       "sell": 2633000,
       "buyback": 2470000,
       "spotIdrGram": 2227596.0
+    },
+    {
+      "time": 1796313767,
+      "sell": 2650000,
+      "buyback": 2486000,
+      "spotIdrGram": 2242048.0
     }
   ],
   "events": [
-    {
-      "time": 1796304600,
-      "impact": "low",
-      "name": "[USD] Unemployment Claims",
-      "icon": "\u25c9",
-      "move": "Fcst: 192K | Prev: 189K",
-      "forecast": "192K",
-      "previous": "189K"
-    },
-    {
-      "time": 1796309100,
-      "impact": "low",
-      "name": "[USD] Final Services PMI",
-      "icon": "\u25c9",
-      "move": "Fcst: 54.7 | Prev: 54.7",
-      "forecast": "54.7",
-      "previous": "54.7"
-    },
-    {
-      "time": 1796310000,
-      "impact": "medium",
-      "name": "[USD] ISM Services PMI",
-      "icon": "\u25a4",
-      "move": "Fcst: 54.6 | Prev: 54.5",
-      "forecast": "54.6",
-      "previous": "54.5"
-    },
-    {
-      "time": 1796310000,
-      "impact": "low",
-      "name": "[USD] Factory Orders m/m",
-      "icon": "\u25c9",
-      "move": "Fcst: 0.4% | Prev: 1.8%",
-      "forecast": "0.4%",
-      "previous": "1.8%"
-    },
-    {
-      "time": 1796311800,
-      "impact": "low",
-      "name": "[USD] Natural Gas Storage",
-      "icon": "\u25c9",
-      "move": "Fcst: -22B | Prev: -24B",
-      "forecast": "-22B",
-      "previous": "-24B"
-    },
     {
       "time": 1796391000,
       "impact": "high",
