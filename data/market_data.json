@@ -1,6 +1,6 @@
 {
-  "updatedAtWib": "2026-12-05 17:32:01 WIB",
-  "timestamp": 1796466721,
+  "updatedAtWib": "2026-12-05 21:27:43 WIB",
+  "timestamp": 1796480863,
   "spot": {
     "price": 3783.3,
     "changePct": -7.11,
@@ -1643,7 +1643,7 @@
       "open": 3810.8,
       "high": 3821.8,
       "low": 3783.3,
-      "close": 3820.1,
+      "close": 3783.3,
       "volume": 3324.0
     }
   ],
@@ -3798,6 +3798,12 @@
     },
     {
       "time": 1796466721,
+      "sell": 2645000,
+      "buyback": 2482000,
+      "spotIdrGram": 2238099.0
+    },
+    {
+      "time": 1796480863,
       "sell": 2645000,
       "buyback": 2482000,
       "spotIdrGram": 2238099.0
