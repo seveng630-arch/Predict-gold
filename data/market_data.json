@@ -1,6 +1,6 @@
 {
-  "updatedAtWib": "2026-12-05 21:27:43 WIB",
-  "timestamp": 1796480863,
+  "updatedAtWib": "2026-12-06 01:22:53 WIB",
+  "timestamp": 1796494973,
   "spot": {
     "price": 3783.3,
     "changePct": -7.11,
@@ -14,12 +14,12 @@
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "sell": 2645000,
     "buyback": 2482000,
-    "prevDaySell": 2619000,
-    "changeIdr": 26000,
-    "changePct": 0.99,
+    "prevDaySell": 2645000,
+    "changeIdr": 0,
+    "changePct": 0.0,
     "spotIdrGram": 2238099.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
@@ -3804,6 +3804,12 @@
     },
     {
       "time": 1796480863,
+      "sell": 2645000,
+      "buyback": 2482000,
+      "spotIdrGram": 2238099.0
+    },
+    {
+      "time": 1796494973,
       "sell": 2645000,
       "buyback": 2482000,
       "spotIdrGram": 2238099.0
