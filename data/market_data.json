@@ -1,9 +1,9 @@
 {
-  "updatedAtWib": "2026-12-08 01:32:00 WIB",
-  "timestamp": 1796668320,
+  "updatedAtWib": "2026-12-08 05:37:04 WIB",
+  "timestamp": 1796683024,
   "spot": {
-    "price": 3783.0,
-    "changePct": -7.16,
+    "price": 3805.7,
+    "changePct": -6.61,
     "high": 3847.8,
     "low": 3771.6,
     "source": "GitHub Actions \u00b7 Live Market Feed"
@@ -15,61 +15,37 @@
   },
   "antam": {
     "date": "2026-12-08",
-    "sell": 2634000,
-    "buyback": 2471000,
+    "sell": 2650000,
+    "buyback": 2486000,
     "prevDaySell": 2646000,
-    "changeIdr": -12000,
-    "changePct": -0.45,
-    "spotIdrGram": 2228678.0,
+    "changeIdr": 4000,
+    "changePct": 0.15,
+    "spotIdrGram": 2242051.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
       "price": 104.64,
-      "changePct": -0.2,
+      "changePct": -0.19,
       "suffix": "pts"
     },
     "wti": {
-      "price": 82.3,
-      "changePct": -5.39,
+      "price": 81.23,
+      "changePct": -6.62,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 44.96,
-      "changePct": 1.63,
+      "price": 45.45,
+      "changePct": 2.74,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 5.02,
-      "changePct": -0.71,
+      "price": 5.0,
+      "changePct": -0.99,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1795446000,
-      "open": 3668.8,
-      "high": 3682.0,
-      "low": 3658.6,
-      "close": 3669.7,
-      "volume": 22458.0
-    },
-    {
-      "time": 1795449600,
-      "open": 3669.5,
-      "high": 3676.2,
-      "low": 3657.5,
-      "close": 3672.6,
-      "volume": 22385.0
-    },
-    {
-      "time": 1795453200,
-      "open": 3672.6,
-      "high": 3675.7,
-      "low": 3646.9,
-      "close": 3653.6,
-      "volume": 14495.0
-    },
     {
       "time": 1795456800,
       "open": 3653.2,
@@ -1633,17 +1609,41 @@
     {
       "time": 1796666400,
       "open": 3774.9,
-      "high": 3784.3,
+      "high": 3793.0,
       "low": 3774.5,
-      "close": 3783.0,
-      "volume": 1676.0
+      "close": 3782.7,
+      "volume": 6126.0
     },
     {
-      "time": 1796667715,
-      "open": 3783.0,
-      "high": 3783.0,
-      "low": 3783.0,
-      "close": 3783.0,
+      "time": 1796670000,
+      "open": 3782.6,
+      "high": 3794.6,
+      "low": 3782.1,
+      "close": 3793.1,
+      "volume": 3028.0
+    },
+    {
+      "time": 1796673600,
+      "open": 3793.4,
+      "high": 3808.2,
+      "low": 3793.2,
+      "close": 3805.8,
+      "volume": 3678.0
+    },
+    {
+      "time": 1796677200,
+      "open": 3806.0,
+      "high": 3806.3,
+      "low": 3800.8,
+      "close": 3805.7,
+      "volume": 1524.0
+    },
+    {
+      "time": 1796680798,
+      "open": 3805.7,
+      "high": 3805.7,
+      "low": 3805.7,
+      "close": 3805.7,
       "volume": 0.0
     }
   ],
@@ -3245,8 +3245,8 @@
       "open": 3825.6,
       "high": 3847.8,
       "low": 3771.7,
-      "close": 3783.0,
-      "volume": 113626.0
+      "close": 3805.7,
+      "volume": 126240.0
     }
   ],
   "antamHistory": [
@@ -3885,18 +3885,15 @@
       "sell": 2634000,
       "buyback": 2471000,
       "spotIdrGram": 2228678.0
+    },
+    {
+      "time": 1796683024,
+      "sell": 2650000,
+      "buyback": 2486000,
+      "spotIdrGram": 2242051.0
     }
   ],
   "events": [
-    {
-      "time": 1796673600,
-      "impact": "low",
-      "name": "[USD] Consumer Credit m/m",
-      "icon": "\u25c9",
-      "move": "Fcst: 12.6B | Prev: 27.8B",
-      "forecast": "12.6B",
-      "previous": "27.8B"
-    },
     {
       "time": 1796727600,
       "impact": "low",
@@ -3977,6 +3974,15 @@
       "move": "Fcst: 3.65B | Prev: 3.75M",
       "forecast": "3.65B",
       "previous": "3.75M"
+    },
+    {
+      "time": 1796828400,
+      "impact": "low",
+      "name": "[USD] Final Wholesale Inventories m/m",
+      "icon": "\u25c9",
+      "move": "Fcst: 0.8% | Prev: 0.9%",
+      "forecast": "0.8%",
+      "previous": "0.9%"
     }
   ]
 }
