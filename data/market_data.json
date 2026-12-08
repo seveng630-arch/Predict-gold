@@ -1,11 +1,11 @@
 {
-  "updatedAtWib": "2026-12-09 01:24:52 WIB",
-  "timestamp": 1796754292,
+  "updatedAtWib": "2026-12-09 05:31:24 WIB",
+  "timestamp": 1796769084,
   "spot": {
-    "price": 3797.1,
-    "changePct": -7.71,
+    "price": 3783.6,
+    "changePct": -8.04,
     "high": 3826.3,
-    "low": 3781.5,
+    "low": 3778.9,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
@@ -15,61 +15,37 @@
   },
   "antam": {
     "date": "2026-12-09",
-    "sell": 2643000,
-    "buyback": 2478000,
+    "sell": 2634000,
+    "buyback": 2469000,
     "prevDaySell": 2651000,
-    "changeIdr": -8000,
-    "changePct": -0.3,
-    "spotIdrGram": 2235398.0,
+    "changeIdr": -17000,
+    "changePct": -0.64,
+    "spotIdrGram": 2227450.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.72,
-      "changePct": -0.3,
+      "price": 104.74,
+      "changePct": -0.28,
       "suffix": "pts"
     },
     "wti": {
-      "price": 81.86,
-      "changePct": -2.96,
+      "price": 82.28,
+      "changePct": -2.47,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 45.35,
-      "changePct": -1.25,
+      "price": 45.22,
+      "changePct": -1.55,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.99,
-      "changePct": -1.79,
+      "price": 5.0,
+      "changePct": -1.42,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1795532400,
-      "open": 3621.9,
-      "high": 3622.4,
-      "low": 3564.5,
-      "close": 3567.8,
-      "volume": 26936.0
-    },
-    {
-      "time": 1795536000,
-      "open": 3568.5,
-      "high": 3574.6,
-      "low": 3557.4,
-      "close": 3563.5,
-      "volume": 16119.0
-    },
-    {
-      "time": 1795539600,
-      "open": 3563.8,
-      "high": 3573.2,
-      "low": 3560.3,
-      "close": 3566.4,
-      "volume": 9144.0
-    },
     {
       "time": 1795543200,
       "open": 3566.0,
@@ -1633,17 +1609,41 @@
     {
       "time": 1796752800,
       "open": 3793.1,
-      "high": 3797.5,
-      "low": 3792.6,
-      "close": 3796.9,
-      "volume": 734.0
+      "high": 3802.4,
+      "low": 3791.5,
+      "close": 3792.2,
+      "volume": 4382.0
     },
     {
-      "time": 1796753683,
-      "open": 3797.1,
-      "high": 3797.1,
-      "low": 3797.1,
-      "close": 3797.1,
+      "time": 1796756400,
+      "open": 3792.4,
+      "high": 3796.0,
+      "low": 3784.7,
+      "close": 3787.9,
+      "volume": 2550.0
+    },
+    {
+      "time": 1796760000,
+      "open": 3787.9,
+      "high": 3792.7,
+      "low": 3783.9,
+      "close": 3786.8,
+      "volume": 2390.0
+    },
+    {
+      "time": 1796763600,
+      "open": 3786.4,
+      "high": 3786.6,
+      "low": 3778.9,
+      "close": 3783.6,
+      "volume": 2364.0
+    },
+    {
+      "time": 1796767198,
+      "open": 3783.6,
+      "high": 3783.6,
+      "low": 3783.6,
+      "close": 3783.6,
       "volume": 0.0
     }
   ],
@@ -3244,9 +3244,9 @@
       "time": 1796706000,
       "open": 3825.6,
       "high": 3826.3,
-      "low": 3781.5,
-      "close": 3797.1,
-      "volume": 80647.0
+      "low": 3778.9,
+      "close": 3783.6,
+      "volume": 91577.0
     }
   ],
   "antamHistory": [
@@ -3921,18 +3921,15 @@
       "sell": 2643000,
       "buyback": 2478000,
       "spotIdrGram": 2235398.0
+    },
+    {
+      "time": 1796769084,
+      "sell": 2634000,
+      "buyback": 2469000,
+      "spotIdrGram": 2227450.0
     }
   ],
   "events": [
-    {
-      "time": 1796765400,
-      "impact": "low",
-      "name": "[USD] API Weekly Statistical Bulletin",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "time": 1796828400,
       "impact": "low",
@@ -3956,8 +3953,8 @@
       "impact": "low",
       "name": "[USD] Crude Oil Inventories",
       "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
+      "move": "Fcst: 1.5M | Prev: 3.3M",
+      "forecast": "1.5M",
       "previous": "3.3M"
     },
     {
@@ -4013,6 +4010,15 @@
       "move": "Fcst: 2.9% | Prev: 2.6%",
       "forecast": "2.9%",
       "previous": "2.6%"
+    },
+    {
+      "time": 1796909400,
+      "impact": "high",
+      "name": "[USD] CPI m/m",
+      "icon": "\u26a1",
+      "move": "Fcst: -0.1% | Prev: 0.4%",
+      "forecast": "-0.1%",
+      "previous": "0.4%"
     }
   ]
 }
