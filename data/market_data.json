@@ -1,11 +1,11 @@
 {
-  "updatedAtWib": "2026-12-10 01:41:09 WIB",
-  "timestamp": 1796841669,
+  "updatedAtWib": "2026-12-10 05:42:18 WIB",
+  "timestamp": 1796856138,
   "spot": {
-    "price": 3803.7,
-    "changePct": -7.55,
-    "high": 3841.7,
-    "low": 3760.5,
+    "price": 3858.8,
+    "changePct": -6.21,
+    "high": 3881.2,
+    "low": 3740.0,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
@@ -15,61 +15,37 @@
   },
   "antam": {
     "date": "2026-12-10",
-    "sell": 2645000,
-    "buyback": 2479000,
+    "sell": 2683000,
+    "buyback": 2515000,
     "prevDaySell": 2664000,
-    "changeIdr": -19000,
-    "changePct": -0.71,
-    "spotIdrGram": 2236471.0,
+    "changeIdr": 19000,
+    "changePct": 0.71,
+    "spotIdrGram": 2268868.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.75,
-      "changePct": -0.15,
+      "price": 104.57,
+      "changePct": -0.31,
       "suffix": "pts"
     },
     "wti": {
-      "price": 82.15,
-      "changePct": -1.2,
+      "price": 82.35,
+      "changePct": -0.96,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 46.0,
-      "changePct": 0.69,
+      "price": 47.16,
+      "changePct": 3.22,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.97,
-      "changePct": -1.99,
+      "price": 4.94,
+      "changePct": -2.74,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1795618800,
-      "open": 3499.3,
-      "high": 3500.8,
-      "low": 3453.8,
-      "close": 3472.6,
-      "volume": 29403.0
-    },
-    {
-      "time": 1795622400,
-      "open": 3472.4,
-      "high": 3496.8,
-      "low": 3471.1,
-      "close": 3494.7,
-      "volume": 17235.0
-    },
-    {
-      "time": 1795626000,
-      "open": 3494.7,
-      "high": 3558.0,
-      "low": 3492.7,
-      "close": 3542.3,
-      "volume": 25470.0
-    },
     {
       "time": 1795629600,
       "open": 3542.4,
@@ -1633,17 +1609,41 @@
     {
       "time": 1796839200,
       "open": 3805.4,
-      "high": 3807.3,
+      "high": 3811.6,
       "low": 3798.0,
-      "close": 3804.1,
-      "volume": 3845.0
+      "close": 3810.2,
+      "volume": 5882.0
     },
     {
-      "time": 1796841064,
-      "open": 3803.7,
-      "high": 3803.7,
-      "low": 3803.7,
-      "close": 3803.7,
+      "time": 1796842800,
+      "open": 3809.4,
+      "high": 3821.7,
+      "low": 3740.0,
+      "close": 3815.4,
+      "volume": 49881.0
+    },
+    {
+      "time": 1796846400,
+      "open": 3815.4,
+      "high": 3878.9,
+      "low": 3766.3,
+      "close": 3876.2,
+      "volume": 34315.0
+    },
+    {
+      "time": 1796850000,
+      "open": 3876.8,
+      "high": 3881.2,
+      "low": 3841.0,
+      "close": 3858.8,
+      "volume": 10173.0
+    },
+    {
+      "time": 1796853599,
+      "open": 3858.8,
+      "high": 3858.8,
+      "low": 3858.8,
+      "close": 3858.8,
       "volume": 0.0
     }
   ],
@@ -3243,10 +3243,10 @@
     {
       "time": 1796792400,
       "open": 3784.1,
-      "high": 3841.7,
-      "low": 3760.5,
-      "close": 3803.7,
-      "volume": 105717.0
+      "high": 3881.2,
+      "low": 3740.0,
+      "close": 3858.8,
+      "volume": 202097.0
     }
   ],
   "antamHistory": [
@@ -3957,45 +3957,15 @@
       "sell": 2645000,
       "buyback": 2479000,
       "spotIdrGram": 2236471.0
+    },
+    {
+      "time": 1796856138,
+      "sell": 2683000,
+      "buyback": 2515000,
+      "spotIdrGram": 2268868.0
     }
   ],
   "events": [
-    {
-      "time": 1796842800,
-      "impact": "high",
-      "name": "[USD] Federal Funds Rate",
-      "icon": "\u26a1",
-      "move": "Fcst: 4.25% | Prev: 4.00%",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "time": 1796842800,
-      "impact": "high",
-      "name": "[USD] FOMC Economic Projections",
-      "icon": "\u26a1",
-      "move": "Gejolak Besar (\u00b11,2\u20133,5%)",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": 1796842800,
-      "impact": "high",
-      "name": "[USD] FOMC Statement",
-      "icon": "\u26a1",
-      "move": "Gejolak Besar (\u00b11,2\u20133,5%)",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": 1796844600,
-      "impact": "high",
-      "name": "[USD] FOMC Press Conference",
-      "icon": "\u26a1",
-      "move": "Gejolak Besar (\u00b11,2\u20133,5%)",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "time": 1796909400,
       "impact": "high",
@@ -4049,6 +4019,42 @@
       "move": "Fcst: -27B | Prev: -24B",
       "forecast": "-27B",
       "previous": "-24B"
+    },
+    {
+      "time": 1796925660,
+      "impact": "low",
+      "name": "[USD] 30-y Bond Auction",
+      "icon": "\u25c9",
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": "5.44|2.4"
+    },
+    {
+      "time": 1796929200,
+      "impact": "low",
+      "name": "[USD] Federal Budget Balance",
+      "icon": "\u25c9",
+      "move": "Fcst: -264.7B | Prev: -404.1B",
+      "forecast": "-264.7B",
+      "previous": "-404.1B"
+    },
+    {
+      "time": 1797000000,
+      "impact": "low",
+      "name": "[USD] FOMC Member Barkin Speaks",
+      "icon": "\u25c9",
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": 1797000000,
+      "impact": "low",
+      "name": "[USD] FOMC Member Goolsbee Speaks",
+      "icon": "\u25c9",
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": ""
     }
   ]
 }
