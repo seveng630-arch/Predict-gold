@@ -1,11 +1,11 @@
 {
-  "updatedAtWib": "2026-12-10 22:23:11 WIB",
-  "timestamp": 1796916191,
+  "updatedAtWib": "2026-12-11 01:55:10 WIB",
+  "timestamp": 1796928910,
   "spot": {
-    "price": 3784.8,
-    "changePct": -6.09,
+    "price": 3744.4,
+    "changePct": -7.09,
     "high": 3881.2,
-    "low": 3740.0,
+    "low": 3736.7,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
@@ -14,62 +14,38 @@
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-10",
-    "sell": 2191000,
-    "buyback": 2059000,
-    "prevDaySell": 2664000,
-    "changeIdr": -473000,
-    "changePct": -17.76,
-    "spotIdrGram": 2226697.0,
+    "date": "2026-12-11",
+    "sell": 2168000,
+    "buyback": 2037000,
+    "prevDaySell": 2191000,
+    "changeIdr": -23000,
+    "changePct": -1.05,
+    "spotIdrGram": 2202928.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 105.36,
-      "changePct": 0.69,
+      "price": 105.5,
+      "changePct": 0.82,
       "suffix": "pts"
     },
     "wti": {
-      "price": 82.43,
-      "changePct": 1.03,
+      "price": 81.93,
+      "changePct": 0.42,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 44.97,
-      "changePct": 0.74,
+      "price": 44.27,
+      "changePct": -0.83,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.96,
-      "changePct": -1.33,
+      "price": 4.92,
+      "changePct": -2.13,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1796000400,
-      "open": 3715.9,
-      "high": 3731.3,
-      "low": 3694.3,
-      "close": 3699.3,
-      "volume": 9351.0
-    },
-    {
-      "time": 1796004000,
-      "open": 3699.9,
-      "high": 3700.2,
-      "low": 3685.7,
-      "close": 3693.0,
-      "volume": 4687.0
-    },
-    {
-      "time": 1796007600,
-      "open": 3692.1,
-      "high": 3704.9,
-      "low": 3688.7,
-      "close": 3690.9,
-      "volume": 2970.0
-    },
     {
       "time": 1796011200,
       "open": 3690.7,
@@ -1634,16 +1610,40 @@
       "time": 1796914800,
       "open": 3788.8,
       "high": 3789.3,
-      "low": 3765.0,
-      "close": 3782.5,
-      "volume": 6315.0
+      "low": 3750.0,
+      "close": 3758.2,
+      "volume": 21173.0
     },
     {
-      "time": 1796915590,
-      "open": 3784.8,
-      "high": 3784.8,
-      "low": 3784.8,
-      "close": 3784.8,
+      "time": 1796918400,
+      "open": 3757.4,
+      "high": 3778.8,
+      "low": 3747.8,
+      "close": 3758.7,
+      "volume": 13367.0
+    },
+    {
+      "time": 1796922000,
+      "open": 3757.9,
+      "high": 3761.4,
+      "low": 3736.7,
+      "close": 3744.8,
+      "volume": 11582.0
+    },
+    {
+      "time": 1796925600,
+      "open": 3744.8,
+      "high": 3751.4,
+      "low": 3738.6,
+      "close": 3748.6,
+      "volume": 5577.0
+    },
+    {
+      "time": 1796928306,
+      "open": 3744.4,
+      "high": 3744.4,
+      "low": 3744.4,
+      "close": 3744.4,
       "volume": 0.0
     }
   ],
@@ -3244,9 +3244,9 @@
       "time": 1796878800,
       "open": 3857.7,
       "high": 3867.1,
-      "low": 3765.3,
-      "close": 3784.8,
-      "volume": 107959.0
+      "low": 3737.5,
+      "close": 3744.4,
+      "volume": 153320.0
     }
   ],
   "antamHistory": [
@@ -3987,27 +3987,15 @@
       "sell": 2191000,
       "buyback": 2059000,
       "spotIdrGram": 2226697.0
+    },
+    {
+      "time": 1796928910,
+      "sell": 2168000,
+      "buyback": 2037000,
+      "spotIdrGram": 2202928.0
     }
   ],
   "events": [
-    {
-      "time": 1796916600,
-      "impact": "low",
-      "name": "[USD] Natural Gas Storage",
-      "icon": "\u25c9",
-      "move": "Fcst: -27B | Prev: -24B",
-      "forecast": "-27B",
-      "previous": "-24B"
-    },
-    {
-      "time": 1796925660,
-      "impact": "low",
-      "name": "[USD] 30-y Bond Auction",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": "5.44|2.4"
-    },
     {
       "time": 1796929200,
       "impact": "low",
