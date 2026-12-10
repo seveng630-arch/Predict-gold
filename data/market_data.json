@@ -1,42 +1,42 @@
 {
-  "updatedAtWib": "2026-12-10 14:18:13 WIB",
-  "timestamp": 1796887093,
+  "updatedAtWib": "2026-12-10 18:13:41 WIB",
+  "timestamp": 1796901221,
   "spot": {
-    "price": 3801.3,
-    "changePct": -5.68,
+    "price": 3797.8,
+    "changePct": -5.77,
     "high": 3881.2,
     "low": 3740.0,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18385.0,
-    "changePct": 2.02,
+    "rate": 18365.0,
+    "changePct": 1.91,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-10",
-    "sell": 2657000,
-    "buyback": 2491000,
+    "sell": 2206036,
+    "buyback": 2074000,
     "prevDaySell": 2664000,
-    "changeIdr": -7000,
-    "changePct": -0.26,
-    "spotIdrGram": 2246914.0,
-    "source": "Kalibrasi Spot \u00d7 USD/IDR"
+    "changeIdr": -457964,
+    "changePct": -17.19,
+    "spotIdrGram": 2242403.0,
+    "source": "Harga-Emas.org"
   },
   "macro": {
     "dxy": {
-      "price": 104.68,
-      "changePct": 0.04,
+      "price": 104.77,
+      "changePct": 0.12,
       "suffix": "pts"
     },
     "wti": {
-      "price": 82.14,
-      "changePct": 0.67,
+      "price": 82.24,
+      "changePct": 0.8,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 45.55,
-      "changePct": 2.05,
+      "price": 45.57,
+      "changePct": 2.1,
       "suffix": "$/oz"
     },
     "yield": {
@@ -46,38 +46,6 @@
     }
   },
   "candles1h": [
-    {
-      "time": 1795665600,
-      "open": 3602.1,
-      "high": 3626.7,
-      "low": 3601.4,
-      "close": 3620.4,
-      "volume": 4449.0
-    },
-    {
-      "time": 1795789800,
-      "open": 3670.8,
-      "high": 3672.5,
-      "low": 3651.9,
-      "close": 3664.4,
-      "volume": 13498.0
-    },
-    {
-      "time": 1795793400,
-      "open": 3664.0,
-      "high": 3665.2,
-      "low": 3642.7,
-      "close": 3654.1,
-      "volume": 10373.0
-    },
-    {
-      "time": 1795797000,
-      "open": 3654.1,
-      "high": 3664.9,
-      "low": 3645.2,
-      "close": 3661.0,
-      "volume": 8752.0
-    },
     {
       "time": 1795800600,
       "open": 3660.7,
@@ -1634,16 +1602,48 @@
       "time": 1796886000,
       "open": 3807.4,
       "high": 3809.0,
-      "low": 3798.5,
-      "close": 3801.3,
-      "volume": 584.0
+      "low": 3787.6,
+      "close": 3788.5,
+      "volume": 3418.0
     },
     {
-      "time": 1796886481,
-      "open": 3801.3,
-      "high": 3801.3,
-      "low": 3801.3,
+      "time": 1796889600,
+      "open": 3788.1,
+      "high": 3799.0,
+      "low": 3778.1,
+      "close": 3793.1,
+      "volume": 5815.0
+    },
+    {
+      "time": 1796893200,
+      "open": 3792.7,
+      "high": 3794.1,
+      "low": 3781.4,
+      "close": 3783.4,
+      "volume": 3685.0
+    },
+    {
+      "time": 1796896800,
+      "open": 3783.1,
+      "high": 3804.0,
+      "low": 3782.4,
       "close": 3801.3,
+      "volume": 3115.0
+    },
+    {
+      "time": 1796900400,
+      "open": 3801.1,
+      "high": 3801.5,
+      "low": 3797.6,
+      "close": 3797.8,
+      "volume": 100.0
+    },
+    {
+      "time": 1796900620,
+      "open": 3797.8,
+      "high": 3797.8,
+      "low": 3797.8,
+      "close": 3797.8,
       "volume": 0.0
     }
   ],
@@ -3245,8 +3245,8 @@
       "open": 3857.7,
       "high": 3867.1,
       "low": 3776.7,
-      "close": 3801.3,
-      "volume": 38549.0
+      "close": 3797.9,
+      "volume": 54129.0
     }
   ],
   "antamHistory": [
@@ -3975,6 +3975,12 @@
       "sell": 2657000,
       "buyback": 2491000,
       "spotIdrGram": 2246914.0
+    },
+    {
+      "time": 1796901221,
+      "sell": 2206036,
+      "buyback": 2074000,
+      "spotIdrGram": 2242403.0
     }
   ],
   "events": [
