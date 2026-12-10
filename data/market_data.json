@@ -1,83 +1,51 @@
 {
-  "updatedAtWib": "2026-12-10 18:13:41 WIB",
-  "timestamp": 1796901221,
+  "updatedAtWib": "2026-12-10 22:23:11 WIB",
+  "timestamp": 1796916191,
   "spot": {
-    "price": 3797.8,
-    "changePct": -5.77,
+    "price": 3784.8,
+    "changePct": -6.09,
     "high": 3881.2,
     "low": 3740.0,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18365.0,
-    "changePct": 1.91,
+    "rate": 18299.0,
+    "changePct": 1.55,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-10",
-    "sell": 2206036,
-    "buyback": 2074000,
+    "sell": 2191000,
+    "buyback": 2059000,
     "prevDaySell": 2664000,
-    "changeIdr": -457964,
-    "changePct": -17.19,
-    "spotIdrGram": 2242403.0,
-    "source": "Harga-Emas.org"
+    "changeIdr": -473000,
+    "changePct": -17.76,
+    "spotIdrGram": 2226697.0,
+    "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 104.77,
-      "changePct": 0.12,
+      "price": 105.36,
+      "changePct": 0.69,
       "suffix": "pts"
     },
     "wti": {
-      "price": 82.24,
-      "changePct": 0.8,
+      "price": 82.43,
+      "changePct": 1.03,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 45.57,
-      "changePct": 2.1,
+      "price": 44.97,
+      "changePct": 0.74,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.94,
-      "changePct": -2.74,
+      "price": 4.96,
+      "changePct": -1.33,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1795800600,
-      "open": 3660.7,
-      "high": 3675.9,
-      "low": 3655.0,
-      "close": 3674.7,
-      "volume": 8607.0
-    },
-    {
-      "time": 1795802400,
-      "open": 3674.2,
-      "high": 3682.3,
-      "low": 3666.2,
-      "close": 3668.5,
-      "volume": 0.0
-    },
-    {
-      "time": 1795993200,
-      "open": 3692.3,
-      "high": 3729.4,
-      "low": 3691.6,
-      "close": 3720.4,
-      "volume": 7546.0
-    },
-    {
-      "time": 1795996800,
-      "open": 3720.0,
-      "high": 3723.6,
-      "low": 3695.3,
-      "close": 3717.4,
-      "volume": 4675.0
-    },
     {
       "time": 1796000400,
       "open": 3715.9,
@@ -1633,17 +1601,49 @@
     {
       "time": 1796900400,
       "open": 3801.1,
-      "high": 3801.5,
-      "low": 3797.6,
-      "close": 3797.8,
-      "volume": 100.0
+      "high": 3812.7,
+      "low": 3797.3,
+      "close": 3804.4,
+      "volume": 3400.0
     },
     {
-      "time": 1796900620,
-      "open": 3797.8,
-      "high": 3797.8,
-      "low": 3797.8,
-      "close": 3797.8,
+      "time": 1796904000,
+      "open": 3804.1,
+      "high": 3813.8,
+      "low": 3796.2,
+      "close": 3799.8,
+      "volume": 4056.0
+    },
+    {
+      "time": 1796907600,
+      "open": 3799.4,
+      "high": 3858.0,
+      "low": 3790.0,
+      "close": 3806.1,
+      "volume": 21919.0
+    },
+    {
+      "time": 1796911200,
+      "open": 3806.6,
+      "high": 3818.3,
+      "low": 3783.1,
+      "close": 3788.8,
+      "volume": 18229.0
+    },
+    {
+      "time": 1796914800,
+      "open": 3788.8,
+      "high": 3789.3,
+      "low": 3765.0,
+      "close": 3782.5,
+      "volume": 6315.0
+    },
+    {
+      "time": 1796915590,
+      "open": 3784.8,
+      "high": 3784.8,
+      "low": 3784.8,
+      "close": 3784.8,
       "volume": 0.0
     }
   ],
@@ -3244,9 +3244,9 @@
       "time": 1796878800,
       "open": 3857.7,
       "high": 3867.1,
-      "low": 3776.7,
-      "close": 3797.9,
-      "volume": 54129.0
+      "low": 3765.3,
+      "close": 3784.8,
+      "volume": 107959.0
     }
   ],
   "antamHistory": [
@@ -3981,54 +3981,15 @@
       "sell": 2206036,
       "buyback": 2074000,
       "spotIdrGram": 2242403.0
+    },
+    {
+      "time": 1796916191,
+      "sell": 2191000,
+      "buyback": 2059000,
+      "spotIdrGram": 2226697.0
     }
   ],
   "events": [
-    {
-      "time": 1796909400,
-      "impact": "high",
-      "name": "[USD] Core CPI m/m",
-      "icon": "\u26a1",
-      "move": "Fcst: 0.2% | Prev: 0.3%",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "time": 1796909400,
-      "impact": "high",
-      "name": "[USD] Core CPI y/y",
-      "icon": "\u26a1",
-      "move": "Fcst: 2.9% | Prev: 2.6%",
-      "forecast": "2.9%",
-      "previous": "2.6%"
-    },
-    {
-      "time": 1796909400,
-      "impact": "high",
-      "name": "[USD] CPI m/m",
-      "icon": "\u26a1",
-      "move": "Fcst: -0.1% | Prev: 0.4%",
-      "forecast": "-0.1%",
-      "previous": "0.4%"
-    },
-    {
-      "time": 1796909400,
-      "impact": "high",
-      "name": "[USD] CPI y/y",
-      "icon": "\u26a1",
-      "move": "Fcst: 3.7% | Prev: 3.7%",
-      "forecast": "3.7%",
-      "previous": "3.7%"
-    },
-    {
-      "time": 1796909400,
-      "impact": "low",
-      "name": "[USD] Unemployment Claims",
-      "icon": "\u25c9",
-      "move": "Fcst: 192K | Prev: 181K",
-      "forecast": "192K",
-      "previous": "181K"
-    },
     {
       "time": 1796916600,
       "impact": "low",
@@ -4069,6 +4030,24 @@
       "time": 1797000000,
       "impact": "low",
       "name": "[USD] FOMC Member Goolsbee Speaks",
+      "icon": "\u25c9",
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": 1797015600,
+      "impact": "medium",
+      "name": "[USD] FOMC Member Waller Speaks",
+      "icon": "\u25a4",
+      "move": "Gejolak Sedang (\u00b10,4\u20131,2%)",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": 1797016500,
+      "impact": "low",
+      "name": "[USD] FOMC Member Cook Speaks",
       "icon": "\u25c9",
       "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
       "forecast": "",
