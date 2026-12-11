@@ -1,83 +1,51 @@
 {
-  "updatedAtWib": "2026-12-11 18:11:08 WIB",
-  "timestamp": 1796987468,
+  "updatedAtWib": "2026-12-11 22:12:33 WIB",
+  "timestamp": 1797001953,
   "spot": {
-    "price": 3752.3,
-    "changePct": -6.2,
-    "high": 3858.0,
+    "price": 3707.6,
+    "changePct": -7.32,
+    "high": 3778.8,
     "low": 3662.3,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18400.0,
-    "changePct": 0.12,
+    "rate": 18295.0,
+    "changePct": -0.46,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-11",
-    "sell": 2184000,
-    "buyback": 2052000,
+    "sell": 2146000,
+    "buyback": 2016000,
     "prevDaySell": 2191000,
-    "changeIdr": -7000,
-    "changePct": -0.32,
-    "spotIdrGram": 2219760.0,
+    "changeIdr": -45000,
+    "changePct": -2.05,
+    "spotIdrGram": 2180801.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 105.09,
-      "changePct": 0.43,
+      "price": 105.46,
+      "changePct": 0.78,
       "suffix": "pts"
     },
     "wti": {
-      "price": 77.16,
-      "changePct": -5.43,
+      "price": 76.01,
+      "changePct": -6.84,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 44.15,
-      "changePct": -1.1,
+      "price": 42.93,
+      "changePct": -3.82,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.93,
-      "changePct": -1.85,
+      "price": 4.88,
+      "changePct": -2.5,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1796068800,
-      "open": 3656.4,
-      "high": 3660.9,
-      "low": 3651.1,
-      "close": 3651.7,
-      "volume": 4332.0
-    },
-    {
-      "time": 1796072400,
-      "open": 3651.4,
-      "high": 3655.9,
-      "low": 3649.3,
-      "close": 3653.2,
-      "volume": 2234.0
-    },
-    {
-      "time": 1796079600,
-      "open": 3653.2,
-      "high": 3661.4,
-      "low": 3644.2,
-      "close": 3644.8,
-      "volume": 0.0
-    },
-    {
-      "time": 1796083200,
-      "open": 3645.3,
-      "high": 3648.6,
-      "low": 3629.8,
-      "close": 3637.4,
-      "volume": 3677.0
-    },
     {
       "time": 1796086800,
       "open": 3637.1,
@@ -1633,17 +1601,49 @@
     {
       "time": 1796986800,
       "open": 3751.3,
-      "high": 3752.9,
-      "low": 3751.2,
-      "close": 3752.3,
-      "volume": 79.0
+      "high": 3763.1,
+      "low": 3750.1,
+      "close": 3760.4,
+      "volume": 4324.0
     },
     {
-      "time": 1796986860,
-      "open": 3752.3,
-      "high": 3752.3,
-      "low": 3752.3,
-      "close": 3752.3,
+      "time": 1796990400,
+      "open": 3760.1,
+      "high": 3760.4,
+      "low": 3736.9,
+      "close": 3737.7,
+      "volume": 5056.0
+    },
+    {
+      "time": 1796994000,
+      "open": 3737.8,
+      "high": 3756.4,
+      "low": 3729.3,
+      "close": 3742.3,
+      "volume": 7923.0
+    },
+    {
+      "time": 1796997600,
+      "open": 3742.3,
+      "high": 3755.4,
+      "low": 3710.6,
+      "close": 3710.6,
+      "volume": 12026.0
+    },
+    {
+      "time": 1797001200,
+      "open": 3710.8,
+      "high": 3712.1,
+      "low": 3705.8,
+      "close": 3708.5,
+      "volume": 1045.0
+    },
+    {
+      "time": 1797001352,
+      "open": 3707.6,
+      "high": 3707.6,
+      "low": 3707.6,
+      "close": 3707.6,
       "volume": 0.0
     }
   ],
@@ -3243,10 +3243,10 @@
     {
       "time": 1796965200,
       "open": 3704.9,
-      "high": 3756.5,
+      "high": 3763.1,
       "low": 3662.3,
-      "close": 3752.3,
-      "volume": 55462.0
+      "close": 3707.6,
+      "volume": 86022.0
     }
   ],
   "antamHistory": [
@@ -4017,27 +4017,15 @@
       "sell": 2184000,
       "buyback": 2052000,
       "spotIdrGram": 2219760.0
+    },
+    {
+      "time": 1797001953,
+      "sell": 2146000,
+      "buyback": 2016000,
+      "spotIdrGram": 2180801.0
     }
   ],
   "events": [
-    {
-      "time": 1797000000,
-      "impact": "low",
-      "name": "[USD] FOMC Member Barkin Speaks",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": 1797000000,
-      "impact": "low",
-      "name": "[USD] FOMC Member Goolsbee Speaks",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "time": 1797015600,
       "impact": "medium",
