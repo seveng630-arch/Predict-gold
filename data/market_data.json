@@ -1,6 +1,6 @@
 {
-  "updatedAtWib": "2026-12-12 17:43:15 WIB",
-  "timestamp": 1797072195,
+  "updatedAtWib": "2026-12-12 21:47:49 WIB",
+  "timestamp": 1797086869,
   "spot": {
     "price": 3743.7,
     "changePct": -6.42,
@@ -4050,6 +4050,12 @@
     },
     {
       "time": 1797072195,
+      "sell": 2180000,
+      "buyback": 2047000,
+      "spotIdrGram": 2214673.0
+    },
+    {
+      "time": 1797086869,
       "sell": 2180000,
       "buyback": 2047000,
       "spotIdrGram": 2214673.0
