@@ -1,179 +1,51 @@
 {
-  "updatedAtWib": "2026-12-15 20:28:07 WIB",
-  "timestamp": 1797341287,
+  "updatedAtWib": "2026-12-16 13:46:11 WIB",
+  "timestamp": 1797403571,
   "spot": {
-    "price": 3731.6,
-    "changePct": -3.15,
-    "high": 3734.5,
-    "low": 3673.3,
+    "price": 3698.6,
+    "changePct": -4.01,
+    "high": 3748.2,
+    "low": 3690.5,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
     "rate": 18415.0,
-    "changePct": 0.2,
+    "changePct": 0.28,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-15",
-    "sell": 2175000,
-    "buyback": 2042000,
-    "prevDaySell": 2144000,
-    "changeIdr": 31000,
-    "changePct": 1.45,
-    "spotIdrGram": 2209315.0,
+    "date": "2026-12-16",
+    "sell": 2156000,
+    "buyback": 2024000,
+    "prevDaySell": 2175000,
+    "changeIdr": -19000,
+    "changePct": -0.87,
+    "spotIdrGram": 2189777.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
       "price": 106.04,
-      "changePct": 0.35,
+      "changePct": 0.5,
       "suffix": "pts"
     },
     "wti": {
-      "price": 77.03,
-      "changePct": -5.96,
+      "price": 76.46,
+      "changePct": -0.96,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 43.25,
-      "changePct": -1.49,
+      "price": 42.49,
+      "changePct": -1.85,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.86,
-      "changePct": -1.58,
+      "price": 4.84,
+      "changePct": -1.99,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1796252400,
-      "open": 3687.1,
-      "high": 3688.5,
-      "low": 3666.4,
-      "close": 3667.3,
-      "volume": 5238.0
-    },
-    {
-      "time": 1796256000,
-      "open": 3667.6,
-      "high": 3677.1,
-      "low": 3662.9,
-      "close": 3667.1,
-      "volume": 4234.0
-    },
-    {
-      "time": 1796259600,
-      "open": 3667.3,
-      "high": 3692.8,
-      "low": 3663.4,
-      "close": 3688.3,
-      "volume": 6612.0
-    },
-    {
-      "time": 1796263200,
-      "open": 3687.4,
-      "high": 3704.5,
-      "low": 3681.2,
-      "close": 3698.8,
-      "volume": 6780.0
-    },
-    {
-      "time": 1796266800,
-      "open": 3698.5,
-      "high": 3701.8,
-      "low": 3681.3,
-      "close": 3693.8,
-      "volume": 4932.0
-    },
-    {
-      "time": 1796270400,
-      "open": 3693.8,
-      "high": 3694.3,
-      "low": 3677.5,
-      "close": 3678.0,
-      "volume": 1911.0
-    },
-    {
-      "time": 1796274000,
-      "open": 3677.6,
-      "high": 3683.3,
-      "low": 3670.5,
-      "close": 3675.3,
-      "volume": 3279.0
-    },
-    {
-      "time": 1796277600,
-      "open": 3675.5,
-      "high": 3716.2,
-      "low": 3670.2,
-      "close": 3707.3,
-      "volume": 8496.0
-    },
-    {
-      "time": 1796281200,
-      "open": 3707.8,
-      "high": 3715.4,
-      "low": 3683.8,
-      "close": 3689.1,
-      "volume": 4986.0
-    },
-    {
-      "time": 1796284800,
-      "open": 3689.0,
-      "high": 3691.0,
-      "low": 3672.3,
-      "close": 3677.1,
-      "volume": 6156.0
-    },
-    {
-      "time": 1796288400,
-      "open": 3677.3,
-      "high": 3726.8,
-      "low": 3676.8,
-      "close": 3724.3,
-      "volume": 9537.0
-    },
-    {
-      "time": 1796292000,
-      "open": 3724.8,
-      "high": 3766.4,
-      "low": 3723.3,
-      "close": 3761.8,
-      "volume": 23196.0
-    },
-    {
-      "time": 1796295600,
-      "open": 3761.2,
-      "high": 3774.0,
-      "low": 3746.4,
-      "close": 3763.6,
-      "volume": 14535.0
-    },
-    {
-      "time": 1796299200,
-      "open": 3763.2,
-      "high": 3786.2,
-      "low": 3751.0,
-      "close": 3780.5,
-      "volume": 17730.0
-    },
-    {
-      "time": 1796302800,
-      "open": 3779.9,
-      "high": 3803.6,
-      "low": 3774.6,
-      "close": 3775.7,
-      "volume": 23114.0
-    },
-    {
-      "time": 1796306400,
-      "open": 3774.9,
-      "high": 3796.0,
-      "low": 3760.6,
-      "close": 3788.1,
-      "volume": 21031.0
-    },
     {
       "time": 1796310000,
       "open": 3787.3,
@@ -1572,7 +1444,7 @@
       "high": 3729.8,
       "low": 3714.7,
       "close": 3717.6,
-      "volume": 3087.0
+      "volume": 3253.0
     },
     {
       "time": 1797314400,
@@ -1634,28 +1506,148 @@
       "time": 1797339600,
       "open": 3727.5,
       "high": 3734.5,
-      "low": 3723.2,
-      "close": 3732.1,
-      "volume": 1642.0
+      "low": 3694.6,
+      "close": 3696.1,
+      "volume": 8692.0
     },
     {
-      "time": 1797340684,
-      "open": 3731.6,
-      "high": 3731.6,
-      "low": 3731.6,
-      "close": 3731.6,
+      "time": 1797343200,
+      "open": 3696.1,
+      "high": 3726.1,
+      "low": 3693.0,
+      "close": 3716.3,
+      "volume": 11694.0
+    },
+    {
+      "time": 1797346800,
+      "open": 3716.4,
+      "high": 3725.8,
+      "low": 3705.0,
+      "close": 3719.6,
+      "volume": 8983.0
+    },
+    {
+      "time": 1797350400,
+      "open": 3719.7,
+      "high": 3726.0,
+      "low": 3712.9,
+      "close": 3721.7,
+      "volume": 4693.0
+    },
+    {
+      "time": 1797354000,
+      "open": 3721.5,
+      "high": 3741.3,
+      "low": 3721.2,
+      "close": 3741.0,
+      "volume": 6000.0
+    },
+    {
+      "time": 1797357600,
+      "open": 3740.7,
+      "high": 3748.2,
+      "low": 3735.6,
+      "close": 3739.0,
+      "volume": 7505.0
+    },
+    {
+      "time": 1797361200,
+      "open": 3738.8,
+      "high": 3740.3,
+      "low": 3732.3,
+      "close": 3736.1,
+      "volume": 3074.0
+    },
+    {
+      "time": 1797364800,
+      "open": 3736.2,
+      "high": 3744.5,
+      "low": 3723.7,
+      "close": 3724.1,
+      "volume": 4162.0
+    },
+    {
+      "time": 1797368400,
+      "open": 3724.8,
+      "high": 3732.1,
+      "low": 3724.2,
+      "close": 3724.9,
+      "volume": 1295.0
+    },
+    {
+      "time": 1797375600,
+      "open": 3725.0,
+      "high": 3727.2,
+      "low": 3714.7,
+      "close": 3715.5,
+      "volume": 0.0
+    },
+    {
+      "time": 1797379200,
+      "open": 3716.2,
+      "high": 3725.4,
+      "low": 3707.4,
+      "close": 3721.9,
+      "volume": 2299.0
+    },
+    {
+      "time": 1797382800,
+      "open": 3722.0,
+      "high": 3725.7,
+      "low": 3698.3,
+      "close": 3708.2,
+      "volume": 3562.0
+    },
+    {
+      "time": 1797386400,
+      "open": 3707.9,
+      "high": 3709.3,
+      "low": 3690.5,
+      "close": 3708.6,
+      "volume": 4873.0
+    },
+    {
+      "time": 1797390000,
+      "open": 3708.4,
+      "high": 3715.3,
+      "low": 3699.8,
+      "close": 3710.9,
+      "volume": 2887.0
+    },
+    {
+      "time": 1797393600,
+      "open": 3709.8,
+      "high": 3714.5,
+      "low": 3704.4,
+      "close": 3709.2,
+      "volume": 1361.0
+    },
+    {
+      "time": 1797397200,
+      "open": 3709.1,
+      "high": 3714.2,
+      "low": 3701.6,
+      "close": 3704.7,
+      "volume": 1765.0
+    },
+    {
+      "time": 1797400800,
+      "open": 3704.5,
+      "high": 3705.6,
+      "low": 3696.1,
+      "close": 3698.4,
+      "volume": 1431.0
+    },
+    {
+      "time": 1797402970,
+      "open": 3698.6,
+      "high": 3698.6,
+      "low": 3698.6,
+      "close": 3698.6,
       "volume": 0.0
     }
   ],
   "candles1d": [
-    {
-      "time": 1772514000,
-      "open": 5335.7,
-      "high": 5394.2,
-      "low": 5005.0,
-      "close": 5123.7,
-      "volume": 273216.0
-    },
     {
       "time": 1772600400,
       "open": 5110.0,
@@ -3238,15 +3230,23 @@
       "high": 3770.5,
       "low": 3675.8,
       "close": 3689.6,
-      "volume": 129560.0
+      "volume": 97628.0
     },
     {
       "time": 1797310800,
       "open": 3686.1,
-      "high": 3734.5,
+      "high": 3748.2,
       "low": 3673.3,
-      "close": 3731.7,
-      "volume": 43006.0
+      "close": 3738.1,
+      "volume": 97628.0
+    },
+    {
+      "time": 1797397200,
+      "open": 3725.0,
+      "high": 3727.2,
+      "low": 3691.6,
+      "close": 3698.6,
+      "volume": 21504.0
     }
   ],
   "antamHistory": [
@@ -4083,72 +4083,15 @@
       "sell": 2175000,
       "buyback": 2042000,
       "spotIdrGram": 2209315.0
+    },
+    {
+      "time": 1797403571,
+      "sell": 2156000,
+      "buyback": 2024000,
+      "spotIdrGram": 2189777.0
     }
   ],
   "events": [
-    {
-      "time": 1797341400,
-      "impact": "high",
-      "name": "[USD] Core PPI m/m",
-      "icon": "\u26a1",
-      "move": "Fcst: 0.2% | Prev: 0.3%",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "time": 1797341400,
-      "impact": "high",
-      "name": "[USD] PPI m/m",
-      "icon": "\u26a1",
-      "move": "Fcst: -0.1% | Prev: 0.3%",
-      "forecast": "-0.1%",
-      "previous": "0.3%"
-    },
-    {
-      "time": 1797341400,
-      "impact": "low",
-      "name": "[USD] Empire State Manufacturing Index",
-      "icon": "\u25c9",
-      "move": "Fcst: 10.4 | Prev: 7.8",
-      "forecast": "10.4",
-      "previous": "7.8"
-    },
-    {
-      "time": 1797346800,
-      "impact": "low",
-      "name": "[USD] FOMC Member Bowman Speaks",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": 1797358500,
-      "impact": "low",
-      "name": "[USD] FOMC Member Williams Speaks",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": 1797368400,
-      "impact": "low",
-      "name": "[USD] TIC Long-Term Purchases",
-      "icon": "\u25c9",
-      "move": "Fcst: 164.2B | Prev: 155.3B",
-      "forecast": "164.2B",
-      "previous": "155.3B"
-    },
-    {
-      "time": 1797370200,
-      "impact": "low",
-      "name": "[USD] API Weekly Statistical Bulletin",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "time": 1797427800,
       "impact": "high",
@@ -4175,6 +4118,69 @@
       "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "time": 1797430500,
+      "impact": "low",
+      "name": "[USD] Capacity Utilization Rate",
+      "icon": "\u25c9",
+      "move": "Fcst: 76.7% | Prev: 76.4%",
+      "forecast": "76.7%",
+      "previous": "76.4%"
+    },
+    {
+      "time": 1797430500,
+      "impact": "low",
+      "name": "[USD] Industrial Production m/m",
+      "icon": "\u25c9",
+      "move": "Fcst: 0.1% | Prev: -0.4%",
+      "forecast": "0.1%",
+      "previous": "-0.4%"
+    },
+    {
+      "time": 1797432300,
+      "impact": "low",
+      "name": "[USD] Flash Manufacturing PMI",
+      "icon": "\u25c9",
+      "move": "Fcst: 54.0 | Prev: 54.5",
+      "forecast": "54.0",
+      "previous": "54.5"
+    },
+    {
+      "time": 1797432300,
+      "impact": "low",
+      "name": "[USD] Flash Services PMI",
+      "icon": "\u25c9",
+      "move": "Fcst: 54.5 | Prev: 54.7",
+      "forecast": "54.5",
+      "previous": "54.7"
+    },
+    {
+      "time": 1797433200,
+      "impact": "low",
+      "name": "[USD] Business Inventories m/m",
+      "icon": "\u25c9",
+      "move": "Fcst: 0.7% | Prev: 0.5%",
+      "forecast": "0.7%",
+      "previous": "0.5%"
+    },
+    {
+      "time": 1797433200,
+      "impact": "low",
+      "name": "[USD] NAHB Housing Market Index",
+      "icon": "\u25c9",
+      "move": "Fcst: 25 | Prev: 25",
+      "forecast": "25",
+      "previous": "25"
+    },
+    {
+      "time": 1797435000,
+      "impact": "low",
+      "name": "[USD] Crude Oil Inventories",
+      "icon": "\u25c9",
+      "move": "Fcst: 2.1M | Prev: 2.4M",
+      "forecast": "2.1M",
+      "previous": "2.4M"
     }
   ]
 }
