@@ -1,107 +1,51 @@
 {
-  "updatedAtWib": "2026-12-17 18:53:04 WIB",
-  "timestamp": 1797508384,
+  "updatedAtWib": "2026-12-18 01:37:12 WIB",
+  "timestamp": 1797532632,
   "spot": {
-    "price": 3695.7,
-    "changePct": -4.36,
-    "high": 3706.4,
-    "low": 3632.7,
+    "price": 3737.1,
+    "changePct": -3.29,
+    "high": 3739.1,
+    "low": 3651.5,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18425.0,
-    "changePct": 0.28,
+    "rate": 18324.0,
+    "changePct": -0.27,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-17",
-    "sell": 2155000,
-    "buyback": 2023000,
-    "prevDaySell": 2156000,
-    "changeIdr": -1000,
-    "changePct": -0.05,
-    "spotIdrGram": 2189248.0,
+    "date": "2026-12-18",
+    "sell": 2167000,
+    "buyback": 2034000,
+    "prevDaySell": 2155000,
+    "changeIdr": 12000,
+    "changePct": 0.56,
+    "spotIdrGram": 2201637.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 106.27,
-      "changePct": 0.33,
+      "price": 106.17,
+      "changePct": 0.23,
       "suffix": "pts"
     },
     "wti": {
-      "price": 79.94,
-      "changePct": 3.12,
+      "price": 80.69,
+      "changePct": 4.09,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 43.34,
-      "changePct": 3.85,
+      "price": 43.75,
+      "changePct": 4.84,
       "suffix": "$/oz"
     },
     "yield": {
-      "price": 4.89,
-      "changePct": -0.69,
+      "price": 4.98,
+      "changePct": 1.97,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1796414400,
-      "open": 3810.4,
-      "high": 3814.8,
-      "low": 3803.2,
-      "close": 3811.0,
-      "volume": 5406.0
-    },
-    {
-      "time": 1796418000,
-      "open": 3810.8,
-      "high": 3821.8,
-      "low": 3783.3,
-      "close": 3783.3,
-      "volume": 3324.0
-    },
-    {
-      "time": 1796598000,
-      "open": 3820.8,
-      "high": 3843.2,
-      "low": 3819.5,
-      "close": 3835.0,
-      "volume": 4948.0
-    },
-    {
-      "time": 1796601600,
-      "open": 3834.9,
-      "high": 3847.8,
-      "low": 3815.5,
-      "close": 3817.9,
-      "volume": 5236.0
-    },
-    {
-      "time": 1796605200,
-      "open": 3819.1,
-      "high": 3824.8,
-      "low": 3779.1,
-      "close": 3791.8,
-      "volume": 11580.0
-    },
-    {
-      "time": 1796608800,
-      "open": 3792.0,
-      "high": 3802.2,
-      "low": 3790.7,
-      "close": 3798.6,
-      "volume": 3771.0
-    },
-    {
-      "time": 1796612400,
-      "open": 3799.3,
-      "high": 3806.5,
-      "low": 3788.8,
-      "close": 3791.1,
-      "volume": 3078.0
-    },
     {
       "time": 1796616000,
       "open": 3790.7,
@@ -1633,17 +1577,73 @@
     {
       "time": 1797505200,
       "open": 3696.9,
-      "high": 3698.7,
+      "high": 3701.9,
       "low": 3690.9,
-      "close": 3696.0,
-      "volume": 1569.0
+      "close": 3697.0,
+      "volume": 2346.0
     },
     {
-      "time": 1797507781,
-      "open": 3695.7,
-      "high": 3695.7,
-      "low": 3695.7,
-      "close": 3695.7,
+      "time": 1797508800,
+      "open": 3697.6,
+      "high": 3711.1,
+      "low": 3693.8,
+      "close": 3708.2,
+      "volume": 5374.0
+    },
+    {
+      "time": 1797512400,
+      "open": 3708.1,
+      "high": 3718.2,
+      "low": 3690.7,
+      "close": 3695.2,
+      "volume": 9768.0
+    },
+    {
+      "time": 1797516000,
+      "open": 3695.1,
+      "high": 3695.4,
+      "low": 3680.2,
+      "close": 3686.9,
+      "volume": 8703.0
+    },
+    {
+      "time": 1797519600,
+      "open": 3686.6,
+      "high": 3696.7,
+      "low": 3679.5,
+      "close": 3690.5,
+      "volume": 8686.0
+    },
+    {
+      "time": 1797523200,
+      "open": 3690.7,
+      "high": 3700.1,
+      "low": 3688.2,
+      "close": 3699.4,
+      "volume": 6361.0
+    },
+    {
+      "time": 1797526800,
+      "open": 3699.5,
+      "high": 3730.7,
+      "low": 3698.7,
+      "close": 3727.8,
+      "volume": 11513.0
+    },
+    {
+      "time": 1797530400,
+      "open": 3727.8,
+      "high": 3739.1,
+      "low": 3727.1,
+      "close": 3738.0,
+      "volume": 4874.0
+    },
+    {
+      "time": 1797532031,
+      "open": 3737.1,
+      "high": 3737.1,
+      "low": 3737.1,
+      "close": 3737.1,
       "volume": 0.0
     }
   ],
@@ -3243,10 +3243,10 @@
     {
       "time": 1797483600,
       "open": 3675.7,
-      "high": 3706.1,
+      "high": 3739.1,
       "low": 3671.0,
-      "close": 3695.7,
-      "volume": 41180.0
+      "close": 3737.1,
+      "volume": 97279.0
     }
   ],
   "antamHistory": [
@@ -4107,72 +4107,15 @@
       "sell": 2155000,
       "buyback": 2023000,
       "spotIdrGram": 2189248.0
+    },
+    {
+      "time": 1797532632,
+      "sell": 2167000,
+      "buyback": 2034000,
+      "spotIdrGram": 2201637.0
     }
   ],
   "events": [
-    {
-      "time": 1797514200,
-      "impact": "medium",
-      "name": "[USD] Philly Fed Manufacturing Index",
-      "icon": "\u25a4",
-      "move": "Fcst: 12.3 | Prev: 6.3",
-      "forecast": "12.3",
-      "previous": "6.3"
-    },
-    {
-      "time": 1797514200,
-      "impact": "low",
-      "name": "[USD] Building Permits",
-      "icon": "\u25c9",
-      "move": "Fcst: 1.31M | Prev: 1.30M",
-      "forecast": "1.31M",
-      "previous": "1.30M"
-    },
-    {
-      "time": 1797514200,
-      "impact": "low",
-      "name": "[USD] Housing Starts",
-      "icon": "\u25c9",
-      "move": "Fcst: 1.26M | Prev: 1.31M",
-      "forecast": "1.26M",
-      "previous": "1.31M"
-    },
-    {
-      "time": 1797514200,
-      "impact": "low",
-      "name": "[USD] Import Prices m/m",
-      "icon": "\u25c9",
-      "move": "Fcst: -0.4% | Prev: 1.1%",
-      "forecast": "-0.4%",
-      "previous": "1.1%"
-    },
-    {
-      "time": 1797514200,
-      "impact": "low",
-      "name": "[USD] Unemployment Claims",
-      "icon": "\u25c9",
-      "move": "Fcst: 195K | Prev: 193K",
-      "forecast": "195K",
-      "previous": "193K"
-    },
-    {
-      "time": 1797519600,
-      "impact": "low",
-      "name": "[USD] Pending Home Sales m/m",
-      "icon": "\u25c9",
-      "move": "Fcst: 0.2% | Prev: -4.7%",
-      "forecast": "0.2%",
-      "previous": "-4.7%"
-    },
-    {
-      "time": 1797521400,
-      "impact": "low",
-      "name": "[USD] Natural Gas Storage",
-      "icon": "\u25c9",
-      "move": "Fcst: -43B | Prev: -23B",
-      "forecast": "-43B",
-      "previous": "-23B"
-    },
     {
       "time": 1797600600,
       "impact": "low",
@@ -4199,6 +4142,15 @@
       "move": "Gejolak Sedang (\u00b10,4\u20131,2%)",
       "forecast": "",
       "previous": "3.5%"
+    },
+    {
+      "time": 1797606000,
+      "impact": "low",
+      "name": "[USD] CB Leading Index m/m",
+      "icon": "\u25c9",
+      "move": "Fcst: -0.1% | Prev: -0.3%",
+      "forecast": "-0.1%",
+      "previous": "-0.3%"
     }
   ]
 }
