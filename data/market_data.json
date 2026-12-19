@@ -1,9 +1,9 @@
 {
-  "updatedAtWib": "2026-12-19 04:17:39 WIB",
-  "timestamp": 1797628659,
+  "updatedAtWib": "2026-12-19 07:52:32 WIB",
+  "timestamp": 1797641552,
   "spot": {
-    "price": 3671.6,
-    "changePct": -1.88,
+    "price": 3675.1,
+    "changePct": -1.79,
     "high": 3731.8,
     "low": 3644.2,
     "source": "GitHub Actions \u00b7 Live Market Feed"
@@ -15,28 +15,28 @@
   },
   "antam": {
     "date": "2026-12-19",
-    "sell": 2132000,
-    "buyback": 2002000,
+    "sell": 2134000,
+    "buyback": 2004000,
     "prevDaySell": 2121000,
-    "changeIdr": 11000,
-    "changePct": 0.52,
-    "spotIdrGram": 2166709.0,
+    "changeIdr": 13000,
+    "changePct": 0.61,
+    "spotIdrGram": 2168774.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 106.42,
-      "changePct": 0.47,
+      "price": 106.44,
+      "changePct": 0.49,
       "suffix": "pts"
     },
     "wti": {
-      "price": 80.99,
-      "changePct": 4.48,
+      "price": 81.05,
+      "changePct": 4.55,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 42.97,
-      "changePct": 2.97,
+      "price": 43.1,
+      "changePct": 3.29,
       "suffix": "$/oz"
     },
     "yield": {
@@ -1633,17 +1633,17 @@
     {
       "time": 1797627600,
       "open": 3664.8,
-      "high": 3671.7,
+      "high": 3677.3,
       "low": 3664.8,
-      "close": 3671.5,
-      "volume": 458.0
+      "close": 3675.1,
+      "volume": 1878.0
     },
     {
-      "time": 1797628055,
-      "open": 3671.6,
-      "high": 3671.6,
-      "low": 3671.6,
-      "close": 3671.6,
+      "time": 1797631196,
+      "open": 3675.1,
+      "high": 3675.1,
+      "low": 3675.1,
+      "close": 3675.1,
       "volume": 0.0
     }
   ],
@@ -3245,8 +3245,8 @@
       "open": 3675.7,
       "high": 3731.8,
       "low": 3644.3,
-      "close": 3671.6,
-      "volume": 100619.0
+      "close": 3675.1,
+      "volume": 102032.0
     }
   ],
   "antamHistory": [
@@ -4137,6 +4137,12 @@
       "sell": 2132000,
       "buyback": 2002000,
       "spotIdrGram": 2166709.0
+    },
+    {
+      "time": 1797641552,
+      "sell": 2134000,
+      "buyback": 2004000,
+      "spotIdrGram": 2168774.0
     }
   ],
   "events": [
