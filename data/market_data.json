@@ -1,6 +1,6 @@
 {
-  "updatedAtWib": "2026-12-20 22:25:37 WIB",
-  "timestamp": 1797780337,
+  "updatedAtWib": "2026-12-21 03:42:13 WIB",
+  "timestamp": 1797799333,
   "spot": {
     "price": 3677.9,
     "changePct": 4.62,
@@ -9,18 +9,18 @@
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18405.0,
-    "changePct": 0.03,
+    "rate": 18355.0,
+    "changePct": -0.24,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-20",
-    "sell": 2141000,
-    "buyback": 2011000,
+    "date": "2026-12-21",
+    "sell": 2135000,
+    "buyback": 2006000,
     "prevDaySell": 2141000,
-    "changeIdr": 0,
-    "changePct": 0.0,
-    "spotIdrGram": 2176339.0,
+    "changeIdr": -6000,
+    "changePct": -0.28,
+    "spotIdrGram": 2170426.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
@@ -4179,6 +4179,12 @@
       "sell": 2141000,
       "buyback": 2011000,
       "spotIdrGram": 2176339.0
+    },
+    {
+      "time": 1797799333,
+      "sell": 2135000,
+      "buyback": 2006000,
+      "spotIdrGram": 2170426.0
     }
   ],
   "events": [
