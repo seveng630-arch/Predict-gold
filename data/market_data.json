@@ -1,42 +1,42 @@
 {
-  "updatedAtWib": "2026-12-24 02:41:15 WIB",
-  "timestamp": 1798054875,
+  "updatedAtWib": "2026-12-24 08:48:50 WIB",
+  "timestamp": 1798076930,
   "spot": {
-    "price": 3622.7,
-    "changePct": -0.79,
-    "high": 3628.6,
+    "price": 3629.8,
+    "changePct": -0.59,
+    "high": 3644.3,
     "low": 3581.6,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
     "rate": 18442.0,
-    "changePct": 0.23,
+    "changePct": 0.08,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-24",
-    "sell": 2114000,
-    "buyback": 1986000,
+    "sell": 2118000,
+    "buyback": 1990000,
     "prevDaySell": 2109000,
-    "changeIdr": 5000,
-    "changePct": 0.24,
-    "spotIdrGram": 2147984.0,
+    "changeIdr": 9000,
+    "changePct": 0.43,
+    "spotIdrGram": 2152194.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 106.36,
-      "changePct": 0.07,
+      "price": 106.31,
+      "changePct": 0.02,
       "suffix": "pts"
     },
     "wti": {
-      "price": 81.29,
-      "changePct": 0.05,
+      "price": 81.36,
+      "changePct": 0.14,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 41.85,
-      "changePct": -2.08,
+      "price": 42.05,
+      "changePct": -1.62,
       "suffix": "$/oz"
     },
     "yield": {
@@ -46,46 +46,6 @@
     }
   },
   "candles1h": [
-    {
-      "time": 1796965200,
-      "open": 3672.4,
-      "high": 3678.3,
-      "low": 3667.2,
-      "close": 3673.7,
-      "volume": 2157.0
-    },
-    {
-      "time": 1796968800,
-      "open": 3674.4,
-      "high": 3691.1,
-      "low": 3667.6,
-      "close": 3685.1,
-      "volume": 3551.0
-    },
-    {
-      "time": 1796972400,
-      "open": 3685.0,
-      "high": 3723.6,
-      "low": 3683.2,
-      "close": 3721.2,
-      "volume": 5604.0
-    },
-    {
-      "time": 1796976000,
-      "open": 3721.1,
-      "high": 3740.2,
-      "low": 3720.2,
-      "close": 3734.2,
-      "volume": 7806.0
-    },
-    {
-      "time": 1796979600,
-      "open": 3734.2,
-      "high": 3755.3,
-      "low": 3733.9,
-      "close": 3752.4,
-      "volume": 6264.0
-    },
     {
       "time": 1796983200,
       "open": 3752.0,
@@ -1633,29 +1593,61 @@
     {
       "time": 1798052400,
       "open": 3621.9,
-      "high": 3623.6,
+      "high": 3627.6,
       "low": 3619.4,
-      "close": 3622.6,
-      "volume": 956.0
+      "close": 3626.5,
+      "volume": 1980.0
     },
     {
-      "time": 1798054272,
-      "open": 3622.7,
-      "high": 3622.7,
-      "low": 3622.7,
-      "close": 3622.7,
+      "time": 1798056000,
+      "open": 3626.4,
+      "high": 3638.1,
+      "low": 3624.7,
+      "close": 3635.5,
+      "volume": 4458.0
+    },
+    {
+      "time": 1798059600,
+      "open": 3635.3,
+      "high": 3642.2,
+      "low": 3635.3,
+      "close": 3641.4,
+      "volume": 2267.0
+    },
+    {
+      "time": 1798066800,
+      "open": 3641.3,
+      "high": 3644.3,
+      "low": 3630.9,
+      "close": 3632.3,
+      "volume": 2334.0
+    },
+    {
+      "time": 1798070400,
+      "open": 3632.6,
+      "high": 3636.8,
+      "low": 3626.8,
+      "close": 3627.4,
+      "volume": 1532.0
+    },
+    {
+      "time": 1798074000,
+      "open": 3627.7,
+      "high": 3632.0,
+      "low": 3621.4,
+      "close": 3629.6,
+      "volume": 2145.0
+    },
+    {
+      "time": 1798076324,
+      "open": 3629.8,
+      "high": 3629.8,
+      "low": 3629.8,
+      "close": 3629.8,
       "volume": 0.0
     }
   ],
   "candles1d": [
-    {
-      "time": 1773201600,
-      "open": 5194.0,
-      "high": 5230.9,
-      "low": 5155.9,
-      "close": 5179.1,
-      "volume": 140336.0
-    },
     {
       "time": 1773288000,
       "open": 5185.4,
@@ -3238,15 +3230,23 @@
       "high": 3646.4,
       "low": 3583.9,
       "close": 3607.3,
-      "volume": 90688.0
+      "volume": 106151.0
     },
     {
       "time": 1798002000,
       "open": 3616.1,
-      "high": 3628.6,
+      "high": 3642.2,
       "low": 3581.6,
-      "close": 3622.7,
-      "volume": 79243.0
+      "close": 3618.6,
+      "volume": 106151.0
+    },
+    {
+      "time": 1798076324,
+      "open": 3641.6,
+      "high": 3644.3,
+      "low": 3621.4,
+      "close": 3629.8,
+      "volume": 6181.0
     }
   ],
   "antamHistory": [
@@ -4239,6 +4239,12 @@
       "sell": 2114000,
       "buyback": 1986000,
       "spotIdrGram": 2147984.0
+    },
+    {
+      "time": 1798076930,
+      "sell": 2118000,
+      "buyback": 1990000,
+      "spotIdrGram": 2152194.0
     }
   ],
   "events": [
