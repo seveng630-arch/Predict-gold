@@ -1,26 +1,26 @@
 {
-  "updatedAtWib": "2026-12-27 08:00:21 WIB",
-  "timestamp": 1798333221,
+  "updatedAtWib": "2026-12-27 14:44:10 WIB",
+  "timestamp": 1798357450,
   "spot": {
-    "price": 3646.7,
-    "changePct": 2.38,
+    "price": 3651.5,
+    "changePct": 3.27,
     "high": 3663.4,
     "low": 3581.6,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18347.0,
-    "changePct": -0.39,
+    "rate": 18425.0,
+    "changePct": 0.03,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
     "date": "2026-12-27",
-    "sell": 2117000,
-    "buyback": 1989000,
+    "sell": 2129000,
+    "buyback": 2000000,
     "prevDaySell": 2117000,
-    "changeIdr": 0,
-    "changePct": 0.0,
-    "spotIdrGram": 2151076.0,
+    "changeIdr": 12000,
+    "changePct": 0.57,
+    "spotIdrGram": 2163065.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
@@ -35,8 +35,8 @@
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 42.75,
-      "changePct": 1.97,
+      "price": 42.81,
+      "changePct": 2.11,
       "suffix": "$/oz"
     },
     "yield": {
@@ -46,14 +46,6 @@
     }
   },
   "candles1h": [
-    {
-      "time": 1797008400,
-      "open": 3742.4,
-      "high": 3744.7,
-      "low": 3731.6,
-      "close": 3742.2,
-      "volume": 4042.0
-    },
     {
       "time": 1797012000,
       "open": 3741.9,
@@ -1644,6 +1636,14 @@
       "high": 3652.1,
       "low": 3644.8,
       "close": 3646.7,
+      "volume": 0.0
+    },
+    {
+      "time": 1798137897,
+      "open": 3651.5,
+      "high": 3651.5,
+      "low": 3651.5,
+      "close": 3651.5,
       "volume": 0.0
     }
   ],
@@ -3245,8 +3245,8 @@
       "open": 3641.6,
       "high": 3677.6,
       "low": 3621.4,
-      "close": 3646.7,
-      "volume": 89293.0
+      "close": 3651.5,
+      "volume": 61849.0
     }
   ],
   "antamHistory": [
@@ -4299,98 +4299,104 @@
       "sell": 2117000,
       "buyback": 1989000,
       "spotIdrGram": 2151076.0
+    },
+    {
+      "time": 1798357450,
+      "sell": 2129000,
+      "buyback": 2000000,
+      "spotIdrGram": 2163065.0
     }
   ],
   "events": [
     {
-      "time": 1798032600,
-      "impact": "high",
-      "name": "[USD] Core PCE Price Index m/m",
-      "icon": "\u26a1",
-      "move": "Fcst: 0.2% | Prev: 0.3%",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "time": 1798032600,
-      "impact": "high",
-      "name": "[USD] Final GDP q/q",
-      "icon": "\u26a1",
-      "move": "Fcst: 4.3% | Prev: 4.3%",
-      "forecast": "4.3%",
-      "previous": "4.3%"
-    },
-    {
-      "time": 1798032600,
-      "impact": "medium",
-      "name": "[USD] Final GDP Price Index q/q",
-      "icon": "\u25a4",
-      "move": "Fcst: 1.9% | Prev: 1.9%",
-      "forecast": "1.9%",
-      "previous": "1.9%"
-    },
-    {
-      "time": 1798032600,
+      "time": 1798464600,
       "impact": "low",
-      "name": "[USD] Core Durable Goods Orders m/m",
+      "name": "[USD] Goods Trade Balance",
       "icon": "\u25c9",
-      "move": "Fcst: 0.4% | Prev: 0.5%",
-      "forecast": "0.4%",
-      "previous": "0.5%"
+      "move": "Fcst: -145.7B | Prev: -149.5B",
+      "forecast": "-145.7B",
+      "previous": "-149.5B"
     },
     {
-      "time": 1798032600,
+      "time": 1798464600,
       "impact": "low",
-      "name": "[USD] Durable Goods Orders m/m",
+      "name": "[USD] Prelim Wholesale Inventories m/m",
       "icon": "\u25c9",
-      "move": "Fcst: -0.7% | Prev: 0.2%",
-      "forecast": "-0.7%",
-      "previous": "0.2%"
+      "move": "Fcst: 0.5% | Prev: 0.9%",
+      "forecast": "0.5%",
+      "previous": "0.9%"
     },
     {
-      "time": 1798032600,
+      "time": 1798552800,
       "impact": "low",
-      "name": "[USD] Personal Income m/m",
+      "name": "[USD] HPI m/m",
       "icon": "\u25c9",
-      "move": "Fcst: 0.3% | Prev: 0.7%",
-      "forecast": "0.3%",
-      "previous": "0.7%"
+      "move": "Fcst: 0.1% | Prev: 0.0%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
     },
     {
-      "time": 1798032600,
+      "time": 1798552800,
       "impact": "low",
-      "name": "[USD] Personal Spending m/m",
+      "name": "[USD] S&P/CS Composite-20 HPI y/y",
       "icon": "\u25c9",
-      "move": "Fcst: 0.3% | Prev: 0.3%",
-      "forecast": "0.3%",
-      "previous": "0.3%"
+      "move": "Fcst: 2.4% | Prev: 2.6%",
+      "forecast": "2.4%",
+      "previous": "2.6%"
     },
     {
-      "time": 1798038000,
+      "time": 1798579800,
       "impact": "low",
-      "name": "[USD] New Home Sales",
+      "name": "[USD] API Weekly Statistical Bulletin",
       "icon": "\u25c9",
-      "move": "Fcst: 655K | Prev: 701K",
-      "forecast": "655K",
-      "previous": "701K"
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": ""
     },
     {
-      "time": 1798039800,
+      "time": 1798641900,
+      "impact": "low",
+      "name": "[USD] Chicago PMI",
+      "icon": "\u25c9",
+      "move": "Fcst: 56.1 | Prev: 57.4",
+      "forecast": "56.1",
+      "previous": "57.4"
+    },
+    {
+      "time": 1798644600,
       "impact": "low",
       "name": "[USD] Crude Oil Inventories",
       "icon": "\u25c9",
-      "move": "Fcst: -0.9M | Prev: -2.1M",
-      "forecast": "-0.9M",
-      "previous": "-2.1M"
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": "0.8M"
     },
     {
-      "time": 1798045200,
+      "time": 1798657200,
+      "impact": "high",
+      "name": "[USD] FOMC Meeting Minutes",
+      "icon": "\u26a1",
+      "move": "Gejolak Besar (\u00b11,2\u20133,5%)",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": 1798723800,
+      "impact": "low",
+      "name": "[USD] Unemployment Claims",
+      "icon": "\u25c9",
+      "move": "Fcst: 189K | Prev: 181K",
+      "forecast": "189K",
+      "previous": "181K"
+    },
+    {
+      "time": 1798731000,
       "impact": "low",
       "name": "[USD] Natural Gas Storage",
       "icon": "\u25c9",
-      "move": "Fcst: -100B | Prev: -55B",
-      "forecast": "-100B",
-      "previous": "-55B"
+      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
+      "forecast": "",
+      "previous": "-101B"
     }
   ]
 }
