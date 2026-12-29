@@ -1,42 +1,42 @@
 {
-  "updatedAtWib": "2026-12-29 20:54:20 WIB",
-  "timestamp": 1798552460,
+  "updatedAtWib": "2026-12-30 05:49:04 WIB",
+  "timestamp": 1798584544,
   "spot": {
-    "price": 3603.7,
-    "changePct": -1.69,
+    "price": 3556.2,
+    "changePct": -2.99,
     "high": 3637.7,
-    "low": 3594.7,
+    "low": 3550.2,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
-    "rate": 18460.0,
-    "changePct": 0.32,
+    "rate": 18458.0,
+    "changePct": 0.31,
     "source": "USD/IDR Otomatis"
   },
   "antam": {
-    "date": "2026-12-29",
-    "sell": 2105000,
-    "buyback": 1978000,
-    "prevDaySell": 2107000,
-    "changeIdr": -2000,
-    "changePct": -0.09,
-    "spotIdrGram": 2138804.0,
+    "date": "2026-12-30",
+    "sell": 2077000,
+    "buyback": 1952000,
+    "prevDaySell": 2105000,
+    "changeIdr": -28000,
+    "changePct": -1.33,
+    "spotIdrGram": 2110384.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 106.44,
-      "changePct": 0.06,
+      "price": 106.78,
+      "changePct": 0.39,
       "suffix": "pts"
     },
     "wti": {
-      "price": 79.83,
-      "changePct": -1.8,
+      "price": 78.75,
+      "changePct": -3.12,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 42.5,
-      "changePct": 2.51,
+      "price": 41.4,
+      "changePct": -0.16,
       "suffix": "$/oz"
     },
     "yield": {
@@ -46,70 +46,6 @@
     }
   },
   "candles1h": [
-    {
-      "time": 1797328800,
-      "open": 3726.0,
-      "high": 3730.3,
-      "low": 3720.7,
-      "close": 3722.4,
-      "volume": 3259.0
-    },
-    {
-      "time": 1797332400,
-      "open": 3722.5,
-      "high": 3727.1,
-      "low": 3714.4,
-      "close": 3718.7,
-      "volume": 2352.0
-    },
-    {
-      "time": 1797336000,
-      "open": 3718.9,
-      "high": 3731.7,
-      "low": 3717.8,
-      "close": 3727.2,
-      "volume": 2649.0
-    },
-    {
-      "time": 1797339600,
-      "open": 3727.5,
-      "high": 3734.5,
-      "low": 3694.6,
-      "close": 3696.1,
-      "volume": 8692.0
-    },
-    {
-      "time": 1797343200,
-      "open": 3696.1,
-      "high": 3726.1,
-      "low": 3693.0,
-      "close": 3716.3,
-      "volume": 11694.0
-    },
-    {
-      "time": 1797346800,
-      "open": 3716.4,
-      "high": 3725.8,
-      "low": 3705.0,
-      "close": 3719.6,
-      "volume": 8983.0
-    },
-    {
-      "time": 1797350400,
-      "open": 3719.7,
-      "high": 3726.0,
-      "low": 3712.9,
-      "close": 3721.7,
-      "volume": 4693.0
-    },
-    {
-      "time": 1797354000,
-      "open": 3721.5,
-      "high": 3741.3,
-      "low": 3721.2,
-      "close": 3741.0,
-      "volume": 6000.0
-    },
     {
       "time": 1797357600,
       "open": 3740.7,
@@ -1635,15 +1571,79 @@
       "open": 3602.5,
       "high": 3612.0,
       "low": 3594.7,
-      "close": 3604.9,
-      "volume": 5642.0
+      "close": 3600.1,
+      "volume": 6635.0
     },
     {
-      "time": 1798551856,
-      "open": 3603.7,
-      "high": 3603.7,
-      "low": 3603.7,
-      "close": 3603.7,
+      "time": 1798552800,
+      "open": 3600.1,
+      "high": 3605.8,
+      "low": 3587.0,
+      "close": 3587.6,
+      "volume": 11703.0
+    },
+    {
+      "time": 1798556400,
+      "open": 3587.7,
+      "high": 3591.5,
+      "low": 3571.4,
+      "close": 3576.4,
+      "volume": 12155.0
+    },
+    {
+      "time": 1798560000,
+      "open": 3576.6,
+      "high": 3580.2,
+      "low": 3565.2,
+      "close": 3565.9,
+      "volume": 6032.0
+    },
+    {
+      "time": 1798563600,
+      "open": 3566.1,
+      "high": 3572.8,
+      "low": 3560.6,
+      "close": 3562.6,
+      "volume": 5431.0
+    },
+    {
+      "time": 1798567200,
+      "open": 3562.6,
+      "high": 3565.7,
+      "low": 3557.4,
+      "close": 3559.0,
+      "volume": 4866.0
+    },
+    {
+      "time": 1798570800,
+      "open": 3559.2,
+      "high": 3559.5,
+      "low": 3550.2,
+      "close": 3555.0,
+      "volume": 3183.0
+    },
+    {
+      "time": 1798574400,
+      "open": 3554.8,
+      "high": 3559.0,
+      "low": 3552.8,
+      "close": 3554.6,
+      "volume": 3249.0
+    },
+    {
+      "time": 1798578000,
+      "open": 3555.0,
+      "high": 3557.4,
+      "low": 3552.2,
+      "close": 3556.2,
+      "volume": 1630.0
+    },
+    {
+      "time": 1798581598,
+      "open": 3556.2,
+      "high": 3556.2,
+      "low": 3556.2,
+      "close": 3556.2,
       "volume": 0.0
     }
   ],
@@ -3244,9 +3244,9 @@
       "time": 1798520400,
       "open": 3609.2,
       "high": 3637.7,
-      "low": 3594.7,
-      "close": 3603.7,
-      "volume": 50672.0
+      "low": 3550.2,
+      "close": 3556.2,
+      "volume": 99904.0
     }
   ],
   "antamHistory": [
@@ -4347,36 +4347,15 @@
       "sell": 2105000,
       "buyback": 1978000,
       "spotIdrGram": 2138804.0
+    },
+    {
+      "time": 1798584544,
+      "sell": 2077000,
+      "buyback": 1952000,
+      "spotIdrGram": 2110384.0
     }
   ],
   "events": [
-    {
-      "time": 1798552800,
-      "impact": "low",
-      "name": "[USD] HPI m/m",
-      "icon": "\u25c9",
-      "move": "Fcst: 0.1% | Prev: 0.0%",
-      "forecast": "0.1%",
-      "previous": "0.0%"
-    },
-    {
-      "time": 1798552800,
-      "impact": "low",
-      "name": "[USD] S&P/CS Composite-20 HPI y/y",
-      "icon": "\u25c9",
-      "move": "Fcst: 2.4% | Prev: 2.6%",
-      "forecast": "2.4%",
-      "previous": "2.6%"
-    },
-    {
-      "time": 1798579800,
-      "impact": "low",
-      "name": "[USD] API Weekly Statistical Bulletin",
-      "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "time": 1798641900,
       "impact": "low",
@@ -4391,8 +4370,8 @@
       "impact": "low",
       "name": "[USD] Crude Oil Inventories",
       "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
+      "move": "Fcst: 0.5M | Prev: 0.8M",
+      "forecast": "0.5M",
       "previous": "0.8M"
     },
     {
@@ -4418,8 +4397,8 @@
       "impact": "low",
       "name": "[USD] Natural Gas Storage",
       "icon": "\u25c9",
-      "move": "Fluktuasi Ringan (\u00b10,05\u20130,35%)",
-      "forecast": "",
+      "move": "Fcst: -92B | Prev: -101B",
+      "forecast": "-92B",
       "previous": "-101B"
     }
   ]
