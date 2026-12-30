@@ -1,11 +1,11 @@
 {
-  "updatedAtWib": "2026-12-31 00:15:50 WIB",
-  "timestamp": 1798650950,
+  "updatedAtWib": "2026-12-31 05:55:13 WIB",
+  "timestamp": 1798671313,
   "spot": {
-    "price": 3543.7,
-    "changePct": -3.33,
+    "price": 3537.0,
+    "changePct": -3.51,
     "high": 3583.0,
-    "low": 3531.7,
+    "low": 3524.7,
     "source": "GitHub Actions \u00b7 Live Market Feed"
   },
   "fx": {
@@ -15,77 +15,37 @@
   },
   "antam": {
     "date": "2026-12-31",
-    "sell": 2070000,
-    "buyback": 1945000,
+    "sell": 2066000,
+    "buyback": 1941000,
     "prevDaySell": 2088000,
-    "changeIdr": -18000,
-    "changePct": -0.86,
-    "spotIdrGram": 2102966.0,
+    "changeIdr": -22000,
+    "changePct": -1.05,
+    "spotIdrGram": 2098990.0,
     "source": "Kalibrasi Spot \u00d7 USD/IDR"
   },
   "macro": {
     "dxy": {
-      "price": 106.98,
-      "changePct": 0.57,
+      "price": 106.96,
+      "changePct": 0.55,
       "suffix": "pts"
     },
     "wti": {
-      "price": 76.8,
-      "changePct": -5.52,
+      "price": 77.43,
+      "changePct": -4.75,
       "suffix": "$/bbl"
     },
     "silver": {
-      "price": 40.88,
-      "changePct": -1.4,
+      "price": 40.65,
+      "changePct": -1.96,
       "suffix": "$/oz"
     },
     "yield": {
       "price": 5.06,
-      "changePct": 0.68,
+      "changePct": 0.56,
       "suffix": "%"
     }
   },
   "candles1h": [
-    {
-      "time": 1797426000,
-      "open": 3678.7,
-      "high": 3679.4,
-      "low": 3644.6,
-      "close": 3660.9,
-      "volume": 16943.0
-    },
-    {
-      "time": 1797429600,
-      "open": 3661.3,
-      "high": 3669.5,
-      "low": 3654.1,
-      "close": 3665.5,
-      "volume": 9872.0
-    },
-    {
-      "time": 1797433200,
-      "open": 3665.2,
-      "high": 3667.2,
-      "low": 3636.5,
-      "close": 3637.6,
-      "volume": 10230.0
-    },
-    {
-      "time": 1797436800,
-      "open": 3637.7,
-      "high": 3648.7,
-      "low": 3632.7,
-      "close": 3644.3,
-      "volume": 6539.0
-    },
-    {
-      "time": 1797440400,
-      "open": 3644.0,
-      "high": 3649.5,
-      "low": 3640.5,
-      "close": 3641.7,
-      "volume": 3877.0
-    },
     {
       "time": 1797444000,
       "open": 3641.9,
@@ -1634,16 +1594,56 @@
       "time": 1798646400,
       "open": 3548.9,
       "high": 3549.9,
-      "low": 3543.0,
-      "close": 3543.7,
-      "volume": 807.0
+      "low": 3530.6,
+      "close": 3530.8,
+      "volume": 8814.0
     },
     {
-      "time": 1798646698,
-      "open": 3543.7,
-      "high": 3543.7,
-      "low": 3543.7,
-      "close": 3543.7,
+      "time": 1798650000,
+      "open": 3530.7,
+      "high": 3533.8,
+      "low": 3524.7,
+      "close": 3527.7,
+      "volume": 6165.0
+    },
+    {
+      "time": 1798653600,
+      "open": 3527.9,
+      "high": 3540.4,
+      "low": 3527.5,
+      "close": 3536.8,
+      "volume": 6792.0
+    },
+    {
+      "time": 1798657200,
+      "open": 3536.7,
+      "high": 3548.2,
+      "low": 3531.3,
+      "close": 3531.9,
+      "volume": 6030.0
+    },
+    {
+      "time": 1798660800,
+      "open": 3531.9,
+      "high": 3541.9,
+      "low": 3528.6,
+      "close": 3533.1,
+      "volume": 4114.0
+    },
+    {
+      "time": 1798664400,
+      "open": 3533.4,
+      "high": 3538.1,
+      "low": 3531.2,
+      "close": 3537.0,
+      "volume": 1819.0
+    },
+    {
+      "time": 1798667999,
+      "open": 3537.0,
+      "high": 3537.0,
+      "low": 3537.0,
+      "close": 3537.0,
       "volume": 0.0
     }
   ],
@@ -3245,7 +3245,7 @@
       "open": 0.0,
       "high": 0.0,
       "low": 0.0,
-      "close": 3543.7,
+      "close": 3537.0,
       "volume": 0.0
     }
   ],
@@ -4365,18 +4365,15 @@
       "sell": 2070000,
       "buyback": 1945000,
       "spotIdrGram": 2102966.0
+    },
+    {
+      "time": 1798671313,
+      "sell": 2066000,
+      "buyback": 1941000,
+      "spotIdrGram": 2098990.0
     }
   ],
   "events": [
-    {
-      "time": 1798657200,
-      "impact": "high",
-      "name": "[USD] FOMC Meeting Minutes",
-      "icon": "\u26a1",
-      "move": "Gejolak Besar (\u00b11,2\u20133,5%)",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "time": 1798723800,
       "impact": "low",
